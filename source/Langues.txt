@@ -94,6 +94,7 @@ updlater
 updquit
 upddown
 updskip
+updfail
 [fr=Français]
 Lecture / pause
 Reculer de 10 s
@@ -183,13 +184,14 @@ Désinstaller Lecteur Film ?\n\nTes films ne seront pas touchés.
 Lecteur Film est désinstallé.
 Décodage par la carte graphique
 Langue préférée
-La version {0} est disponible. Tu as la {1}.
-Cette mise à jour est obligatoire pour continuer.
+Une nouvelle version de Lecteur Film est disponible.\n\nVersion installée : {1}\nNouvelle version : {0}
+Cette mise à jour est nécessaire pour continuer à utiliser l'application.
 Mettre à jour
 Plus tard
 Quitter
 Téléchargement...
 Continuer
+La mise à jour n'a pas pu être installée. L'application reste utilisable avec la version actuelle.\n\nDétail : {0}
 [en=English]
 Play / pause
 Back 10 s
@@ -279,13 +281,14 @@ Uninstall Lecteur Film?\n\nYour movies won't be touched.
 Lecteur Film has been uninstalled.
 Decode with the graphics card
 Preferred language
-Version {0} is available. You have {1}.
-This update is required to continue.
+A new version of Lecteur Film is available.\n\nInstalled version: {1}\nNew version: {0}
+This update is required to continue using the application.
 Update
 Later
 Quit
 Downloading...
 Continue
+The update could not be installed. The application can still be used with the current version.\n\nDetails: {0}
 [es=Español]
 Reproducir / pausa
 Retroceder 10 s
@@ -375,13 +378,14 @@ Predeterminado...
 Lecteur Film se ha desinstalado.
 Decodificar con la tarjeta gráfica
 Idioma preferido
-La versión {0} está disponible. Tienes la {1}.
-Esta actualización es obligatoria para continuar.
+Hay una nueva versión de Lecteur Film disponible.\n\nVersión instalada: {1}\nNueva versión: {0}
+Esta actualización es necesaria para seguir utilizando la aplicación.
 Actualizar
 Más tarde
 Salir
 Descargando...
 Continuar
+No se ha podido instalar la actualización. La aplicación puede seguir utilizándose con la versión actual.\n\nDetalles: {0}
 [pt=Português]
 Reproduzir / pausar
 Recuar 10 s
@@ -471,13 +475,14 @@ Desinstalar o Lecteur Film?\n\nOs seus filmes não serão alterados.
 O Lecteur Film foi desinstalado.
 Descodificar com a placa gráfica
 Idioma preferido
-A versão {0} está disponível. Tens a {1}.
-Esta atualização é obrigatória para continuar.
+Está disponível uma nova versão do Lecteur Film.\n\nVersão instalada: {1}\nNova versão: {0}
+Esta atualização é necessária para continuar a utilizar a aplicação.
 Atualizar
 Mais tarde
 Sair
 A transferir...
 Continuar
+Não foi possível instalar a atualização. A aplicação pode continuar a ser utilizada com a versão atual.\n\nDetalhes: {0}
 [it=Italiano]
 Riproduci / pausa
 Indietro di 10 s
@@ -567,13 +572,14 @@ Disinstallare Lecteur Film?\n\nI tuoi film non verranno toccati.
 Lecteur Film è stato disinstallato.
 Decodifica con la scheda grafica
 Lingua preferita
-È disponibile la versione {0}. Hai la {1}.
-Questo aggiornamento è obbligatorio per continuare.
+È disponibile una nuova versione di Lecteur Film.\n\nVersione installata: {1}\nNuova versione: {0}
+Questo aggiornamento è necessario per continuare a utilizzare l'applicazione.
 Aggiorna
 Più tardi
 Esci
 Download in corso...
 Continua
+Impossibile installare l'aggiornamento. L'applicazione resta utilizzabile con la versione attuale.\n\nDettagli: {0}
 [de=Deutsch]
 Wiedergabe / Pause
 10 s zurück
@@ -663,13 +669,14 @@ Lecteur Film deinstallieren?\n\nDeine Filme bleiben unverändert.
 Lecteur Film wurde deinstalliert.
 Dekodierung mit der Grafikkarte
 Bevorzugte Sprache
-Version {0} ist verfügbar. Du hast {1}.
-Dieses Update ist erforderlich, um fortzufahren.
+Eine neue Version von Lecteur Film ist verfügbar.\n\nInstallierte Version: {1}\nNeue Version: {0}
+Dieses Update ist erforderlich, um die Anwendung weiter zu nutzen.
 Aktualisieren
 Später
 Beenden
 Wird heruntergeladen...
 Fortfahren
+Das Update konnte nicht installiert werden. Die Anwendung kann mit der aktuellen Version weiter genutzt werden.\n\nDetails: {0}
 [nl=Nederlands]
 Afspelen / pauzeren
 10 s terug
@@ -759,13 +766,14 @@ Lecteur Film verwijderen?\n\nJe films blijven ongewijzigd.
 Lecteur Film is verwijderd.
 Decoderen met de grafische kaart
 Voorkeurstaal
-Versie {0} is beschikbaar. Je hebt {1}.
-Deze update is verplicht om verder te gaan.
+Er is een nieuwe versie van Lecteur Film beschikbaar.\n\nGeïnstalleerde versie: {1}\nNieuwe versie: {0}
+Deze update is vereist om de toepassing te blijven gebruiken.
 Bijwerken
 Later
 Afsluiten
 Downloaden...
 Doorgaan
+De update kon niet worden geïnstalleerd. De toepassing blijft bruikbaar met de huidige versie.\n\nDetails: {0}
 [pl=Polski]
 Odtwarzaj / pauza
 Cofnij o 10 s
@@ -855,13 +863,14 @@ Odinstalować Lecteur Film?\n\nTwoje filmy pozostaną nienaruszone.
 Lecteur Film został odinstalowany.
 Dekodowanie kartą graficzną
 Preferowany język
-Dostępna jest wersja {0}. Masz wersję {1}.
-Ta aktualizacja jest wymagana, aby kontynuować.
+Dostępna jest nowa wersja programu Lecteur Film.\n\nZainstalowana wersja: {1}\nNowa wersja: {0}
+Ta aktualizacja jest wymagana do dalszego korzystania z aplikacji.
 Aktualizuj
 Później
 Zakończ
 Pobieranie...
 Kontynuuj
+Nie udało się zainstalować aktualizacji. Z aplikacji można nadal korzystać w obecnej wersji.\n\nSzczegóły: {0}
 [tr=Türkçe]
 Oynat / duraklat
 10 sn geri
@@ -951,13 +960,14 @@ Lecteur Film kaldırılsın mı?\n\nFilmlerine dokunulmayacak.
 Lecteur Film kaldırıldı.
 Ekran kartıyla kod çözme
 Tercih edilen dil
-{0} sürümü hazır. Sendeki sürüm: {1}.
-Devam etmek için bu güncelleme zorunludur.
+Lecteur Film için yeni bir sürüm mevcut.\n\nYüklü sürüm: {1}\nYeni sürüm: {0}
+Uygulamayı kullanmaya devam etmek için bu güncelleme gereklidir.
 Güncelle
 Daha sonra
 Çık
 İndiriliyor...
 Devam et
+Güncelleme yüklenemedi. Uygulama mevcut sürümle kullanılmaya devam edilebilir.\n\nAyrıntılar: {0}
 [ru=Русский]
 Воспроизведение / пауза
 Назад на 10 с
@@ -1047,13 +1057,14 @@ Lecteur Film будет установлен для вашей учётной з
 Lecteur Film удалён.
 Декодирование видеокартой
 Предпочитаемый язык
-Доступна версия {0}. У тебя {1}.
-Чтобы продолжить, нужно установить это обновление.
+Доступна новая версия Lecteur Film.\n\nУстановленная версия: {1}\nНовая версия: {0}
+Это обновление необходимо для дальнейшего использования приложения.
 Обновить
 Позже
 Выйти
 Загрузка...
 Продолжить
+Не удалось установить обновление. Приложением можно продолжать пользоваться в текущей версии.\n\nПодробности: {0}
 [uk=Українська]
 Відтворення / пауза
 Назад на 10 с
@@ -1143,13 +1154,14 @@ Lecteur Film буде встановлено для вашого обліков�
 Lecteur Film видалено.
 Декодування відеокартою
 Бажана мова
-Доступна версія {0}. У тебе {1}.
-Щоб продовжити, потрібно встановити це оновлення.
+Доступна нова версія Lecteur Film.\n\nВстановлена версія: {1}\nНова версія: {0}
+Це оновлення необхідне для подальшого використання застосунку.
 Оновити
 Пізніше
 Вийти
 Завантаження...
 Продовжити
+Не вдалося встановити оновлення. Застосунком можна й надалі користуватися в поточній версії.\n\nПодробиці: {0}
 [ar=العربية]
 تشغيل / إيقاف مؤقت
 رجوع 10 ثوانٍ
@@ -1239,13 +1251,14 @@ Lecteur Film видалено.
 تمت إزالة Lecteur Film.
 فك الترميز ببطاقة الرسومات
 اللغة المفضلة
-الإصدار {0} متاح. لديك الإصدار {1}.
-هذا التحديث إلزامي للمتابعة.
+يتوفر إصدار جديد من Lecteur Film.\n\nالإصدار المثبّت: {1}\nالإصدار الجديد: {0}
+هذا التحديث ضروري لمواصلة استخدام التطبيق.
 تحديث
 لاحقًا
 خروج
 جارٍ التنزيل...
 متابعة
+تعذّر تثبيت التحديث. يمكن مواصلة استخدام التطبيق بالإصدار الحالي.\n\nالتفاصيل: {0}
 [hi=हिन्दी]
 चलाएँ / रोकें
 10 से. पीछे
@@ -1335,13 +1348,14 @@ Lecteur Film अनइंस्टॉल करें?\n\nआपकी फ़ि
 Lecteur Film अनइंस्टॉल हो गया।
 ग्राफ़िक्स कार्ड से डिकोड करें
 पसंदीदा भाषा
-संस्करण {0} उपलब्ध है। आपके पास {1} है।
-जारी रखने के लिए यह अपडेट ज़रूरी है।
+Lecteur Film का नया संस्करण उपलब्ध है।\n\nइंस्टॉल किया गया संस्करण: {1}\nनया संस्करण: {0}
+ऐप का उपयोग जारी रखने के लिए यह अपडेट आवश्यक है।
 अपडेट करें
 बाद में
 बाहर निकलें
 डाउनलोड हो रहा है...
 जारी रखें
+अपडेट इंस्टॉल नहीं हो सका। मौजूदा संस्करण के साथ ऐप का उपयोग जारी रखा जा सकता है।\n\nविवरण: {0}
 [zh=中文]
 播放 / 暂停
 后退 10 秒
@@ -1431,13 +1445,14 @@ Lecteur Film 将安装到你的 Windows 帐户，无需管理员权限。
 Lecteur Film 已卸载。
 使用显卡解码
 首选语言
-新版本 {0} 已发布，当前版本为 {1}。
-必须安装此更新才能继续。
+Lecteur Film 有新版本可用。\n\n已安装版本：{1}\n新版本：{0}
+需要安装此更新才能继续使用本应用。
 更新
 稍后
 退出
 正在下载...
 继续
+无法安装更新。仍可继续使用当前版本。\n\n详细信息： {0}
 [ja=日本語]
 再生 / 一時停止
 10 秒戻る
@@ -1527,13 +1542,14 @@ Lecteur Film をアンインストールしますか？\n\n映画ファイルに
 Lecteur Film をアンインストールしました。
 グラフィックカードでデコード
 優先する言語
-バージョン {0} が利用できます（現在 {1}）。
-続けるにはこの更新が必要です。
+Lecteur Film の新しいバージョンが利用可能です。\n\nインストール済みのバージョン：{1}\n新しいバージョン：{0}
+アプリを引き続き使用するには、この更新が必要です。
 更新
 後で
 終了
 ダウンロード中...
 続ける
+更新をインストールできませんでした。現在のバージョンは引き続き使用できます。\n\n詳細： {0}
 [ko=한국어]
 재생 / 일시정지
 10초 뒤로
@@ -1623,10 +1639,11 @@ Lecteur Film을 제거할까요?\n\n영화 파일은 그대로 유지됩니다.
 Lecteur Film이 제거되었습니다.
 그래픽 카드로 디코딩
 선호 언어
-버전 {0}을(를) 사용할 수 있습니다. 현재 버전은 {1}입니다.
-계속하려면 이 업데이트가 필요합니다.
+Lecteur Film의 새 버전을 사용할 수 있습니다.\n\n설치된 버전: {1}\n새 버전: {0}
+애플리케이션을 계속 사용하려면 이 업데이트가 필요합니다.
 업데이트
 나중에
 종료
 다운로드 중...
 계속
+업데이트를 설치하지 못했습니다. 현재 버전은 계속 사용할 수 있습니다.\n\n세부 정보: {0}

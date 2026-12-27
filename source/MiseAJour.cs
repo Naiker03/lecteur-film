@@ -120,19 +120,19 @@ class UpdateForm : Form
         FormBorderStyle = FormBorderStyle.FixedDialog;
         MaximizeBox = MinimizeBox = ShowInTaskbar = false;
         StartPosition = FormStartPosition.CenterParent;
-        ClientSize = new Size(S(460), S(180));
+        ClientSize = new Size(S(460), S(236));
         Font = new Font("Segoe UI", 10f);
-        text.SetBounds(S(20), S(18), S(420), S(72));
-        text.Text = string.Format(L.T("updavail"), update.Latest, Installation.Version) + (update.Required ? "\n" + L.T("updmust") : "");
-        bar.SetBounds(S(20), S(94), S(420), S(16));
+        text.SetBounds(S(20), S(18), S(420), S(140));
+        text.Text = string.Format(L.T("updavail"), update.Latest, Installation.Version) + (update.Required ? "\n\n" + L.T("updmust") : "");
+        bar.SetBounds(S(20), S(60), S(420), S(16));
         bar.Visible = false;
-        go.SetBounds(S(235), S(126), S(205), S(36));
+        go.SetBounds(S(235), S(182), S(205), S(36));
         go.Text = L.T("updgo");
         go.Click += delegate { Start(); };
-        other.SetBounds(S(20), S(126), S(205), S(36));
+        other.SetBounds(S(20), S(182), S(205), S(36));
         SetOther(update.Required ? "updquit" : "updlater", update.Required ? DialogResult.Abort : DialogResult.Ignore);
         other.Click += delegate { DialogResult = otherResult; };
-        Controls.AddRange(new Control[] { text, bar, go, other });
+        Controls.AddRange(new Control[] { bar, text, go, other });
         AcceptButton = go;
         FormClosing += delegate
         {
@@ -166,7 +166,7 @@ class UpdateForm : Form
                     catch (Exception e) { error = e.Message; }
                 }
                 // Une panne ne doit jamais empecher de regarder un film, meme si la mise a jour est obligatoire.
-                text.Text = L.T("failed") + " " + error;
+                text.Text = string.Format(L.T("updfail"), error);
                 bar.Visible = false;
                 go.Enabled = true;
                 go.Text = L.T("retry");
