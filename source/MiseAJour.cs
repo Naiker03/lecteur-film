@@ -30,11 +30,11 @@ class AppUpdate
         return (HttpWebResponse)r.GetResponse();
     }
 
-    // Renvoie null si le fichier est invalide ou si le lecteur est a jour.
+    // Renvoie null si le lecteur est a jour.
     static AppUpdate Parse(string text, Version mine)
     {
         Match m = Regex.Match(text, @"\A(\d{1,4}(?:\.\d{1,4}){1,3})\s+(\d{1,4}(?:\.\d{1,4}){1,3})\s+([0-9a-f]{64})\s*\z");
-        if (!m.Success) return null;
+        if (!m.Success) throw new FormatException("version.txt");
         AppUpdate u = new AppUpdate();
         u.Latest = new Version(m.Groups[1].Value);
         u.Required = mine < new Version(m.Groups[2].Value);
@@ -42,23 +42,31 @@ class AppUpdate
         return u.Latest > mine ? u : null;
     }
 
-    public static void Check(Form owner, Action<AppUpdate> found)
+    // "none" n'est fourni que pour une verification demandee par l'utilisateur : vrai = a jour, faux = echec.
+    public static void Check(Form owner, Action<AppUpdate> found, Action<bool> none)
     {
-        if (Environment.GetEnvironmentVariable(SkipVariable) != null) return;
+        if (none == null && Environment.GetEnvironmentVariable(SkipVariable) != null) return;
         Thread t = new Thread(delegate()
         {
+            AppUpdate u = null;
+            bool ok = false;
             try
             {
-                AppUpdate u;
                 using (HttpWebResponse r = Get(infoUrl, 8000))
                 using (StreamReader s = new StreamReader(r.GetResponseStream()))
                 {
                     char[] c = new char[300];
                     u = Parse(new string(c, 0, s.ReadBlock(c, 0, c.Length)), new Version(Installation.Version));
                 }
-                if (u != null) owner.BeginInvoke((Action)delegate { found(u); });
+                ok = true;
             }
             catch (Exception) { } // hors ligne ou site indisponible : on reessaiera au prochain demarrage
+            try
+            {
+                if (u != null) owner.BeginInvoke((Action)delegate { found(u); });
+                else if (none != null) owner.BeginInvoke((Action)delegate { none(ok); });
+            }
+            catch (InvalidOperationException) { } // lecteur ferme entre-temps
         });
         t.IsBackground = true;
         t.Start();

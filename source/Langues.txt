@@ -95,6 +95,25 @@ updquit
 upddown
 updskip
 updfail
+menu
+keys
+checkupd
+uptodate
+updcheckfail
+website
+report
+about
+abengine
+abdecode
+absystem
+ablicence
+copy
+cpu
+gfx
+skipmin
+kspace
+kesc
+tech
 [fr=Français]
 Lecture / pause
 Reculer de 10 s
@@ -192,6 +211,25 @@ Quitter
 Téléchargement...
 Continuer
 La mise à jour n'a pas pu être installée. L'application reste utilisable avec la version actuelle.\n\nDétail : {0}
+Menu
+Raccourcis clavier
+Rechercher les mises à jour
+Vous utilisez la dernière version ({0}).
+Impossible de vérifier les mises à jour. Vérifiez votre connexion Internet.
+Site web
+Signaler un problème
+À propos de Lecteur Film
+Moteur vidéo
+Décodage vidéo
+Système
+Licence
+Copier les informations
+Processeur
+Carte graphique
+Reculer / avancer d'une minute
+Espace
+Échap
+Infos techniques
 [en=English]
 Play / pause
 Back 10 s
@@ -289,6 +327,25 @@ Quit
 Downloading...
 Continue
 The update could not be installed. The application can still be used with the current version.\n\nDetails: {0}
+Menu
+Keyboard shortcuts
+Check for updates
+You are using the latest version ({0}).
+Could not check for updates. Check your Internet connection.
+Website
+Report a problem
+About Lecteur Film
+Video engine
+Video decoding
+System
+Licence
+Copy information
+Processor
+Graphics card
+Back / forward one minute
+Space
+Esc
+Technical info
 [es=Español]
 Reproducir / pausa
 Retroceder 10 s
@@ -386,6 +443,25 @@ Salir
 Descargando...
 Continuar
 No se ha podido instalar la actualización. La aplicación puede seguir utilizándose con la versión actual.\n\nDetalles: {0}
+Menú
+Atajos de teclado
+Buscar actualizaciones
+Está utilizando la última versión ({0}).
+No se han podido buscar actualizaciones. Compruebe su conexión a Internet.
+Sitio web
+Informar de un problema
+Acerca de Lecteur Film
+Motor de vídeo
+Decodificación
+Sistema
+Licencia
+Copiar la información
+Procesador
+Tarjeta gráfica
+Retroceder / avanzar un minuto
+Espacio
+Esc
+Información técnica
 [pt=Português]
 Reproduzir / pausar
 Recuar 10 s
@@ -483,6 +559,25 @@ Sair
 A transferir...
 Continuar
 Não foi possível instalar a atualização. A aplicação pode continuar a ser utilizada com a versão atual.\n\nDetalhes: {0}
+Menu
+Atalhos de teclado
+Procurar atualizações
+Está a utilizar a versão mais recente ({0}).
+Não foi possível procurar atualizações. Verifique a ligação à Internet.
+Site
+Comunicar um problema
+Acerca do Lecteur Film
+Motor de vídeo
+Descodificação
+Sistema
+Licença
+Copiar as informações
+Processador
+Placa gráfica
+Recuar / avançar um minuto
+Espaço
+Esc
+Informações técnicas
 [it=Italiano]
 Riproduci / pausa
 Indietro di 10 s
@@ -580,6 +675,25 @@ Esci
 Download in corso...
 Continua
 Impossibile installare l'aggiornamento. L'applicazione resta utilizzabile con la versione attuale.\n\nDettagli: {0}
+Menu
+Scorciatoie da tastiera
+Cerca aggiornamenti
+È in uso la versione più recente ({0}).
+Impossibile cercare aggiornamenti. Verificare la connessione a Internet.
+Sito web
+Segnala un problema
+Informazioni su Lecteur Film
+Motore video
+Decodifica video
+Sistema
+Licenza
+Copia le informazioni
+Processore
+Scheda grafica
+Indietro / avanti di un minuto
+Spazio
+Esc
+Informazioni tecniche
 [de=Deutsch]
 Wiedergabe / Pause
 10 s zurück
@@ -677,6 +791,25 @@ Beenden
 Wird heruntergeladen...
 Fortfahren
 Das Update konnte nicht installiert werden. Die Anwendung kann mit der aktuellen Version weiter genutzt werden.\n\nDetails: {0}
+Menü
+Tastenkürzel
+Nach Updates suchen
+Sie verwenden die neueste Version ({0}).
+Die Suche nach Updates ist fehlgeschlagen. Prüfen Sie Ihre Internetverbindung.
+Website
+Problem melden
+Über Lecteur Film
+Video-Engine
+Videodekodierung
+System
+Lizenz
+Informationen kopieren
+Prozessor
+Grafikkarte
+Eine Minute zurück / vor
+Leertaste
+Esc
+Technische Infos
 [nl=Nederlands]
 Afspelen / pauzeren
 10 s terug
@@ -774,6 +907,25 @@ Afsluiten
 Downloaden...
 Doorgaan
 De update kon niet worden geïnstalleerd. De toepassing blijft bruikbaar met de huidige versie.\n\nDetails: {0}
+Menu
+Sneltoetsen
+Zoeken naar updates
+U gebruikt de nieuwste versie ({0}).
+Er kon niet naar updates worden gezocht. Controleer uw internetverbinding.
+Website
+Een probleem melden
+Over Lecteur Film
+Video-engine
+Videodecodering
+Systeem
+Licentie
+Informatie kopiëren
+Processor
+Grafische kaart
+Eén minuut terug / vooruit
+Spatie
+Esc
+Technische info
 [pl=Polski]
 Odtwarzaj / pauza
 Cofnij o 10 s
@@ -871,6 +1023,25 @@ Zakończ
 Pobieranie...
 Kontynuuj
 Nie udało się zainstalować aktualizacji. Z aplikacji można nadal korzystać w obecnej wersji.\n\nSzczegóły: {0}
+Menu
+Skróty klawiszowe
+Sprawdź aktualizacje
+Używana jest najnowsza wersja ({0}).
+Nie udało się sprawdzić aktualizacji. Należy sprawdzić połączenie z Internetem.
+Strona internetowa
+Zgłoś problem
+Lecteur Film – informacje
+Silnik wideo
+Dekodowanie wideo
+System
+Licencja
+Kopiuj informacje
+Procesor
+Karta graficzna
+Minuta wstecz / naprzód
+Spacja
+Esc
+Informacje techniczne
 [tr=Türkçe]
 Oynat / duraklat
 10 sn geri
@@ -968,6 +1139,25 @@ Daha sonra
 İndiriliyor...
 Devam et
 Güncelleme yüklenemedi. Uygulama mevcut sürümle kullanılmaya devam edilebilir.\n\nAyrıntılar: {0}
+Menü
+Klavye kısayolları
+Güncellemeleri denetle
+En son sürümü kullanıyorsunuz ({0}).
+Güncellemeler denetlenemedi. İnternet bağlantınızı kontrol edin.
+Web sitesi
+Sorun bildir
+Lecteur Film hakkında
+Video motoru
+Video kod çözme
+Sistem
+Lisans
+Bilgileri kopyala
+İşlemci
+Ekran kartı
+Bir dakika geri / ileri
+Boşluk
+Esc
+Teknik bilgiler
 [ru=Русский]
 Воспроизведение / пауза
 Назад на 10 с
@@ -1065,6 +1255,25 @@ Lecteur Film удалён.
 Загрузка...
 Продолжить
 Не удалось установить обновление. Приложением можно продолжать пользоваться в текущей версии.\n\nПодробности: {0}
+Меню
+Сочетания клавиш
+Проверить обновления
+Установлена последняя версия ({0}).
+Не удалось проверить обновления. Проверьте подключение к Интернету.
+Веб-сайт
+Сообщить о проблеме
+О программе Lecteur Film
+Видеодвижок
+Декодирование
+Система
+Лицензия
+Копировать сведения
+Процессор
+Видеокарта
+На минуту назад / вперёд
+Пробел
+Esc
+Техническая информация
 [uk=Українська]
 Відтворення / пауза
 Назад на 10 с
@@ -1162,6 +1371,25 @@ Lecteur Film видалено.
 Завантаження...
 Продовжити
 Не вдалося встановити оновлення. Застосунком можна й надалі користуватися в поточній версії.\n\nПодробиці: {0}
+Меню
+Сполучення клавіш
+Перевірити оновлення
+Встановлено останню версію ({0}).
+Не вдалося перевірити оновлення. Перевірте підключення до Інтернету.
+Вебсайт
+Повідомити про проблему
+Про Lecteur Film
+Відеорушій
+Декодування
+Система
+Ліцензія
+Копіювати відомості
+Процесор
+Відеокарта
+На хвилину назад / вперед
+Пробіл
+Esc
+Технічна інформація
 [ar=العربية]
 تشغيل / إيقاف مؤقت
 رجوع 10 ثوانٍ
@@ -1259,6 +1487,25 @@ Lecteur Film видалено.
 جارٍ التنزيل...
 متابعة
 تعذّر تثبيت التحديث. يمكن مواصلة استخدام التطبيق بالإصدار الحالي.\n\nالتفاصيل: {0}
+القائمة
+اختصارات لوحة المفاتيح
+البحث عن تحديثات
+أنت تستخدم أحدث إصدار ({0}).
+تعذّر البحث عن تحديثات. تحقق من اتصالك بالإنترنت.
+الموقع الإلكتروني
+الإبلاغ عن مشكلة
+حول Lecteur Film
+محرك الفيديو
+فك ترميز الفيديو
+النظام
+الرخصة
+نسخ المعلومات
+المعالج
+بطاقة الرسومات
+ترجيع / تقديم دقيقة واحدة
+المسافة
+Esc
+معلومات تقنية
 [hi=हिन्दी]
 चलाएँ / रोकें
 10 से. पीछे
@@ -1356,6 +1603,25 @@ Lecteur Film का नया संस्करण उपलब्ध है।
 डाउनलोड हो रहा है...
 जारी रखें
 अपडेट इंस्टॉल नहीं हो सका। मौजूदा संस्करण के साथ ऐप का उपयोग जारी रखा जा सकता है।\n\nविवरण: {0}
+मेनू
+कीबोर्ड शॉर्टकट
+अपडेट जाँचें
+आप नवीनतम संस्करण ({0}) का उपयोग कर रहे हैं।
+अपडेट की जाँच नहीं हो सकी। अपना इंटरनेट कनेक्शन जाँचें।
+वेबसाइट
+समस्या की सूचना दें
+Lecteur Film के बारे में
+वीडियो इंजन
+वीडियो डिकोडिंग
+सिस्टम
+लाइसेंस
+जानकारी कॉपी करें
+प्रोसेसर
+ग्राफ़िक्स कार्ड
+एक मिनट पीछे / आगे
+स्पेस
+Esc
+तकनीकी जानकारी
 [zh=中文]
 播放 / 暂停
 后退 10 秒
@@ -1453,6 +1719,25 @@ Lecteur Film 有新版本可用。\n\n已安装版本：{1}\n新版本：{0}
 正在下载...
 继续
 无法安装更新。仍可继续使用当前版本。\n\n详细信息： {0}
+菜单
+键盘快捷键
+检查更新
+您使用的是最新版本（{0}）。
+无法检查更新。请检查您的网络连接。
+网站
+报告问题
+关于 Lecteur Film
+视频引擎
+视频解码
+系统
+许可证
+复制信息
+处理器
+显卡
+后退 / 前进一分钟
+空格
+Esc
+技术信息
 [ja=日本語]
 再生 / 一時停止
 10 秒戻る
@@ -1550,6 +1835,25 @@ Lecteur Film の新しいバージョンが利用可能です。\n\nインスト
 ダウンロード中...
 続ける
 更新をインストールできませんでした。現在のバージョンは引き続き使用できます。\n\n詳細： {0}
+メニュー
+キーボードショートカット
+更新を確認
+最新バージョン（{0}）をお使いです。
+更新を確認できませんでした。インターネット接続を確認してください。
+ウェブサイト
+問題を報告
+Lecteur Film について
+動画エンジン
+動画デコード
+システム
+ライセンス
+情報をコピー
+CPU
+グラフィックカード
+1 分戻る / 進む
+スペース
+Esc
+技術情報
 [ko=한국어]
 재생 / 일시정지
 10초 뒤로
@@ -1647,3 +1951,22 @@ Lecteur Film의 새 버전을 사용할 수 있습니다.\n\n설치된 버전: {
 다운로드 중...
 계속
 업데이트를 설치하지 못했습니다. 현재 버전은 계속 사용할 수 있습니다.\n\n세부 정보: {0}
+메뉴
+키보드 단축키
+업데이트 확인
+최신 버전({0})을 사용 중입니다.
+업데이트를 확인할 수 없습니다. 인터넷 연결을 확인하세요.
+웹사이트
+문제 신고
+Lecteur Film 정보
+비디오 엔진
+비디오 디코딩
+시스템
+라이선스
+정보 복사
+프로세서
+그래픽 카드
+1분 뒤로 / 앞으로
+스페이스
+Esc
+기술 정보

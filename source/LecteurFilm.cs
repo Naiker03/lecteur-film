@@ -74,7 +74,7 @@ class Player
 
         foreach (string p in new[] { "time-pos", "duration", "volume" }) Observe(p, FmtDouble);
         foreach (string p in new[] { "pause", "mute", "eof-reached" }) Observe(p, FmtFlag);
-        foreach (string p in new[] { "track-list", "media-title" }) Observe(p, FmtString);
+        foreach (string p in new[] { "track-list", "media-title", "mpv-version" }) Observe(p, FmtString);
 
         Thread t = new Thread(EventLoop);
         t.IsBackground = true;
@@ -240,7 +240,7 @@ class MainForm : Form
     readonly ToolTip tips = new ToolTip();
     readonly System.Windows.Forms.Timer timer = new System.Windows.Forms.Timer();
     readonly float scale;
-    IconButton btnOpen, btnBack, btnPlay, btnFwd, btnAudio, btnSubs, btnMute, btnFull, btnFormat, btnShare, btnImage, btnLang;
+    IconButton btnOpen, btnBack, btnPlay, btnFwd, btnAudio, btnSubs, btnMute, btnFull, btnFormat, btnShare, btnImage, btnLang, btnMenu;
 
     Player player;
     readonly string firstFile;
@@ -272,7 +272,7 @@ class MainForm : Form
         Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
         BackColor = Color.Black;
         ClientSize = new Size(S(1100), S(690));
-        MinimumSize = new Size(S(710), S(360));
+        MinimumSize = new Size(S(760), S(360));
         StartPosition = FormStartPosition.CenterScreen;
         AllowDrop = true;
 
@@ -340,6 +340,53 @@ class MainForm : Form
         menuOpen = menu;
     }
 
+    string engine = "";
+
+    void ToggleStats() { player.Command("script-binding", "stats/display-stats-toggle"); }
+
+    void ShowInfo(Form f)
+    {
+        if (fullscreen) ToggleFullscreen();
+        using (f) f.ShowDialog(this);
+    }
+
+    static void OpenLink(string url)
+    {
+        try { System.Diagnostics.Process.Start(url); } catch (System.ComponentModel.Win32Exception) { } // aucun navigateur
+    }
+
+    void MainMenu()
+    {
+        ContextMenuStrip menu = new ContextMenuStrip();
+        menu.Font = new Font("Segoe UI", 10f);
+        Func<string, string, Action, ToolStripMenuItem> add = delegate(string key, string shortcut, Action click)
+        {
+            ToolStripMenuItem item = new ToolStripMenuItem(L.T(key));
+            item.ShortcutKeyDisplayString = shortcut;
+            item.Click += delegate { click(); };
+            menu.Items.Add(item);
+            return item;
+        };
+        add("keys", "F1", delegate { ShowInfo(InfoForm.Shortcuts(scale)); });
+        add("tech", "I", ToggleStats).Enabled = current != null;
+        menu.Items.Add(new ToolStripSeparator());
+        add("checkupd", null, delegate
+        {
+            AppUpdate.Check(this, ShowUpdate, delegate(bool ok)
+            {
+                if (closing) return;
+                if (fullscreen) ToggleFullscreen();
+                MessageBox.Show(this, ok ? string.Format(L.T("uptodate"), Installation.Version) : L.T("updcheckfail"), "Lecteur Film", MessageBoxButtons.OK, ok ? MessageBoxIcon.Information : MessageBoxIcon.Warning);
+            });
+        });
+        add("website", null, delegate { OpenLink("https://naiker03.github.io/lecteur-film/?lang=" + L.Current); });
+        add("report", null, delegate { OpenLink("https://github.com/Naiker03/lecteur-film/issues/new"); });
+        menu.Items.Add(new ToolStripSeparator());
+        add("about", null, delegate { ShowInfo(InfoForm.About(engine, GpuDecoding, scale)); });
+        menu.Show(btnMenu, new Point(0, 0), ToolStripDropDownDirection.AboveRight);
+        menuOpen = menu;
+    }
+
     IconButton AddButton(string glyph, string hint, Action click)
     {
         IconButton b = new IconButton(glyph, 13);
@@ -366,6 +413,7 @@ class MainForm : Form
         btnFormat = AddButton("\uE799", "format|A", FormatMenu);
         btnImage = AddButton("\uE706", "image|C", ShowImage);
         btnLang = AddButton("\uE774", "lang", LanguageMenu);
+        btnMenu = AddButton("\uE700", "menu", MainMenu);
         btnMute = AddButton("\uE767", "mute|M", delegate { player.Command("cycle", "mute"); });
         btnFull = AddButton("\uE740", "full|F", ToggleFullscreen);
         UpdateTexts();
@@ -409,7 +457,7 @@ class MainForm : Form
         total.Location = new Point(w - m - total.Width, S(6));
         seek.SetBounds(time.Right, S(6), Math.Max(10, total.Left - time.Right), S(24));
         int y = S(34), x = m;
-        foreach (Control c in new Control[] { btnPlay, btnBack, btnFwd, btnOpen, btnShare, btnLang }) { c.Location = new Point(x, y); x = c.Right + S(2); }
+        foreach (Control c in new Control[] { btnPlay, btnBack, btnFwd, btnOpen, btnShare, btnLang, btnMenu }) { c.Location = new Point(x, y); x = c.Right + S(2); }
         x = w - m;
         foreach (Control c in new Control[] { btnFull, btnFormat, btnImage, btnSubs, btnAudio, volume, btnMute })
         {
@@ -500,7 +548,7 @@ class MainForm : Form
         {
             try { if (Directory.Exists(UpdateFolder)) Directory.Delete(UpdateFolder, true); }
             catch (IOException) { } catch (UnauthorizedAccessException) { } // installateur encore ouvert
-            AppUpdate.Check(this, ShowUpdate);
+            AppUpdate.Check(this, ShowUpdate, null);
         }
         if (extra.Count == 0) SingleInstance.Listen(delegate(string f)
         {
@@ -518,6 +566,7 @@ class MainForm : Form
                 pos = v == null ? 0 : (double)v;
                 if (!seek.Dragging) { seek.Value = pos; time.Text = Format(pos); }
                 break;
+            case "mpv-version": engine = v as string ?? ""; break;
             case "duration":
                 duration = v == null ? 0 : (double)v;
                 seek.Maximum = Math.Max(1, duration);
@@ -938,7 +987,8 @@ class MainForm : Form
             case Keys.F: case Keys.F11: ToggleFullscreen(); return true;
             case Keys.Escape: if (fullscreen) ToggleFullscreen(); return true;
             case Keys.Control | Keys.O: OpenDialog(); return true;
-            case Keys.I: player.Command("script-binding", "stats/display-stats-toggle"); return true;
+            case Keys.I: ToggleStats(); return true;
+            case Keys.F1: ShowInfo(InfoForm.Shortcuts(scale)); return true;
         }
         return false;
     }
