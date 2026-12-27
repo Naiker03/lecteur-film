@@ -496,6 +496,12 @@ class MainForm : Form
             return;
         }
         timer.Start();
+        if (extra.Count == 0)
+        {
+            try { if (Directory.Exists(UpdateFolder)) Directory.Delete(UpdateFolder, true); }
+            catch (IOException) { } catch (UnauthorizedAccessException) { } // installateur encore ouvert
+            AppUpdate.Check(this, ShowUpdate);
+        }
         if (extra.Count == 0) SingleInstance.Listen(delegate(string f)
         {
             try { BeginInvoke((Action)delegate { if (closing) return; if (WindowState == FormWindowState.Minimized) WindowState = FormWindowState.Normal; if (f != "") Open(f); else Activate(); }); }
@@ -657,6 +663,20 @@ class MainForm : Form
         set { try { File.WriteAllText(Path.Combine(DataDir, "decodage.txt"), value ? "carte graphique" : "processeur"); } catch (IOException) { } }
     }
 
+    static readonly string UpdateFolder = Path.Combine(DataDir, "mise-a-jour");
+
+    void ShowUpdate(AppUpdate update)
+    {
+        if (closing) return;
+        if (fullscreen) ToggleFullscreen();
+        bool playing = current != null && !paused;
+        if (playing) player.Command("set", "pause", "yes");
+        DialogResult r;
+        using (UpdateForm f = new UpdateForm(update, UpdateFolder, current, scale)) r = f.ShowDialog(this);
+        if (r != DialogResult.Ignore) Close();
+        else if (playing) player.Command("set", "pause", "no");
+    }
+
     ImageSettings image;
     ImageForm imageForm;
 
@@ -726,6 +746,11 @@ class MainForm : Form
         s["plein"] = fullscreen;
         s["audio"] = audio;
         s["sub"] = subs;
+        if (image != null)
+        {
+            s["image"] = image.Values;
+            s["mode"] = image.Preset();
+        }
         remoteState = new JavaScriptSerializer().Serialize(s);
     }
 
@@ -735,6 +760,15 @@ class MainForm : Form
         if (action == "ouvrir") { Open(value); return; }
         if (action == "volume") { player.Command("set", "volume", value); return; }
         if (action == "muet") { player.Command("cycle", "mute"); return; }
+        if (action == "mode" || action.StartsWith("image", StringComparison.Ordinal))
+        {
+            int n = int.Parse(value, CultureInfo.InvariantCulture);
+            if (action == "mode") image.Load(n); else image.Values[action[5] - '0'] = n;
+            image.Apply(player);
+            image.Save();
+            if (imageForm != null) imageForm.Display();
+            return;
+        }
         if (current == null) return;
         switch (action)
         {

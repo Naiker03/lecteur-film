@@ -86,5 +86,7 @@ window.T={
 "Dynamique": "Dynamisch",
 "Cinéma": "Kino",
 "Nuit": "Nacht",
-"Installer": "Installieren"
+"Installer": "Installieren",
+"Réglages de l'image": "Bildeinstellungen",
+"Au démarrage, le lecteur vérifie sur GitHub s'il existe une nouvelle version.": "Beim Start prüft der Player auf GitHub, ob es eine neue Version gibt."
 };

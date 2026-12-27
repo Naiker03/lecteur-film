@@ -41,6 +41,16 @@ class ImageSettings
 
     public void Load(int preset) { Presets[preset].CopyTo(Values, 0); }
 
+    // Mode dont les valeurs sont exactement celles en cours, ou -1.
+    public int Preset()
+    {
+        return Array.FindIndex(Presets, delegate(int[] p)
+        {
+            for (int i = 0; i < Count; i++) if (p[i] != Values[i]) return false;
+            return true;
+        });
+    }
+
     public void Save()
     {
         string[] s = Array.ConvertAll(Values, delegate(int v) { return v.ToString(CultureInfo.InvariantCulture); });
@@ -203,7 +213,7 @@ class ImageForm : Form
         Display();
     }
 
-    void Display()
+    public void Display()
     {
         for (int i = 0; i < sliders.Length; i++)
         {

@@ -86,5 +86,7 @@ window.T={
 "Dynamique": "Dinamik",
 "Cinéma": "Sinema",
 "Nuit": "Gece",
-"Installer": "Yükle"
+"Installer": "Yükle",
+"Réglages de l'image": "Görüntü ayarları",
+"Au démarrage, le lecteur vérifie sur GitHub s'il existe une nouvelle version.": "Oynatıcı açılırken GitHub üzerinden yeni sürüm olup olmadığını denetler."
 };

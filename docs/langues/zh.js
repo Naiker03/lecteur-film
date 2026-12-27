@@ -86,5 +86,7 @@ window.T={
 "Dynamique": "鲜艳",
 "Cinéma": "影院",
 "Nuit": "夜间",
-"Installer": "安装"
+"Installer": "安装",
+"Réglages de l'image": "画面设置",
+"Au démarrage, le lecteur vérifie sur GitHub s'il existe une nouvelle version.": "播放器启动时会在 GitHub 上检查是否有新版本。"
 };

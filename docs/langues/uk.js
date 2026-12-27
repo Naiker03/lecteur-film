@@ -86,5 +86,7 @@ window.T={
 "Dynamique": "Яскравий",
 "Cinéma": "Кіно",
 "Nuit": "Ніч",
-"Installer": "Встановити"
+"Installer": "Встановити",
+"Réglages de l'image": "Налаштування зображення",
+"Au démarrage, le lecteur vérifie sur GitHub s'il existe une nouvelle version.": "Під час запуску програвач перевіряє на GitHub, чи є нова версія."
 };

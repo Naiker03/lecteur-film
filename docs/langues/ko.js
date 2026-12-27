@@ -86,5 +86,7 @@ window.T={
 "Dynamique": "다이내믹",
 "Cinéma": "시네마",
 "Nuit": "야간",
-"Installer": "설치"
+"Installer": "설치",
+"Réglages de l'image": "화면 설정",
+"Au démarrage, le lecteur vérifie sur GitHub s'il existe une nouvelle version.": "플레이어를 시작할 때 GitHub에서 새 버전이 있는지 확인합니다."
 };

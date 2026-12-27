@@ -96,6 +96,37 @@ class SetupForm : Form
         Installation.Register(link);
     }
 
+    // Lance par le lecteur : attend sa fermeture, installe, puis le rouvre avec le meme film.
+    static int UpdatePlayer(string pid, string film)
+    {
+        string error = null;
+        try
+        {
+            try { using (Process p = Process.GetProcessById(int.Parse(pid))) p.WaitForExit(30000); }
+            catch (ArgumentException) { } // deja ferme
+            if (Installation.PlayerRunning()) throw new InvalidOperationException(L.T("closefirst"));
+            for (int i = 0; ; i++)
+            {
+                // Un antivirus peut garder les fichiers ouverts un instant.
+                try { Install(false); break; }
+                catch (IOException) { if (i == 9) throw; }
+                catch (UnauthorizedAccessException) { if (i == 9) throw; }
+                Thread.Sleep(500);
+            }
+        }
+        catch (Exception e) { error = e.Message; }
+        if (error != null) MessageBox.Show(L.T("failed") + " " + error, L.T("setup"), MessageBoxButtons.OK, MessageBoxIcon.Warning);
+        if (File.Exists(Installation.Exe))
+        {
+            ProcessStartInfo s = new ProcessStartInfo(Installation.Exe, film == null ? "" : "\"" + film + "\"");
+            s.UseShellExecute = false;
+            s.WorkingDirectory = Installation.Folder;
+            if (error != null) s.EnvironmentVariables["LECTEURFILM_SANS_MAJ"] = "1"; // pas de boucle apres un echec
+            Process.Start(s);
+        }
+        return error == null ? 0 : 1;
+    }
+
     [STAThread]
     static int Main(string[] args)
     {
@@ -106,6 +137,7 @@ class SetupForm : Form
             return 0;
         }
         Application.EnableVisualStyles();
+        if (args.Length > 1 && args[0] == "/maj") return UpdatePlayer(args[1], args.Length > 2 ? args[2] : null);
         Application.SetCompatibleTextRenderingDefault(false);
         Application.Run(new SetupForm());
         return 0;

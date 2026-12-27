@@ -191,6 +191,10 @@ class ShareServer
             case "saut": if (!number || Math.Abs((long)n) > 600) return false; break;
             case "aller": if (!number || n < 0) return false; break;
             case "volume": if (!number || n < 0 || n > 130) return false; break;
+            case "mode": if (!number || n < 0 || n >= ImageSettings.PresetCount) return false; break;
+            case "image0": case "image1": case "image2": case "image3": case "image4": case "image5": case "image6":
+                if (!number || n < ImageSettings.Min(action[5] - '0') || n > 100) return false;
+                break;
             case "audio": if (!number || n < 1) return false; break;
             case "sub": if (value != "no" && (!number || n < 1)) return false; break;
             case "ouvrir":

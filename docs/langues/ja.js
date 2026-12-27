@@ -86,5 +86,7 @@ window.T={
 "Dynamique": "ダイナミック",
 "Cinéma": "シネマ",
 "Nuit": "夜間",
-"Installer": "インストール"
+"Installer": "インストール",
+"Réglages de l'image": "画質設定",
+"Au démarrage, le lecteur vérifie sur GitHub s'il existe une nouvelle version.": "起動時に、新しいバージョンがあるかを GitHub で確認します。"
 };

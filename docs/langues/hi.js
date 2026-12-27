@@ -86,5 +86,7 @@ window.T={
 "Dynamique": "डायनामिक",
 "Cinéma": "सिनेमा",
 "Nuit": "रात",
-"Installer": "इंस्टॉल करें"
+"Installer": "इंस्टॉल करें",
+"Réglages de l'image": "चित्र सेटिंग",
+"Au démarrage, le lecteur vérifie sur GitHub s'il existe une nouvelle version.": "शुरू होते समय प्लेयर GitHub पर देखता है कि नया संस्करण है या नहीं।"
 };
