@@ -1,0 +1,1496 @@
+[cles]
+play
+back
+fwd
+open
+audio
+subs
+share
+format
+image
+mute
+unmute
+full
+unfull
+lang
+langauto
+drop
+cantread
+engine
+choose
+videos
+allfiles
+volume
+nosub
+loadsub
+noaudio
+fmt0
+fmt1
+fmt2
+nonet
+shareerr
+wifi
+pickfolder
+scan
+orurl
+thencode
+folder
+keeps
+stop
+changefolder
+close
+img0
+img1
+img2
+img3
+img4
+img5
+img6
+pre0
+pre1
+pre2
+pre3
+films
+remote
+search
+invlc
+otherapp
+onpc
+direct
+empty
+notfound
+entercode
+openbtn
+badcode
+toomany
+expired
+connecting
+rescan
+unreachable
+nofilm
+position
+none
+min
+sec
+gb
+setup
+setupintro
+desktop
+install
+installing
+closefirst
+failed
+retry
+done
+setdefault
+unask
+undone
+gpu
+[fr=Français]
+Lecture / pause
+Reculer de 10 s
+Avancer de 10 s
+Ouvrir un film
+Langue audio
+Sous-titres
+Partager sur le Wi-Fi
+Format d'image
+Réglages de l'image
+Couper le son
+Remettre le son
+Plein écran
+Quitter le plein écran
+Langue
+Automatique
+Glisse un film ici\nou clique pour en choisir un
+Impossible de lire ce fichier :
+Erreur du moteur vidéo :
+Choisir un film
+Vidéos
+Tous les fichiers
+Volume
+Aucun sous-titre
+Charger un fichier de sous-titres...
+Aucune piste audio
+Format d'origine
+Plein écran (zoom, bords coupés)
+Plein écran (image étirée)
+Aucun réseau local trouvé.
+Partage impossible :
+Partage Wi-Fi
+Dossier de films à partager
+Scanne le QR code avec ton téléphone, connecté au même réseau.
+Ou ouvre cette adresse dans son navigateur :
+puis entre le code :
+Dossier :
+Le partage continue si tu fermes cette fenêtre. Il s'arrête avec le lecteur.
+Arrêter le partage
+Changer de dossier...
+Fermer
+Luminosité
+Contraste
+Couleur
+Gamma
+Teinte
+Chaleur
+Contraste dynamique
+Normal
+Dynamique
+Cinéma
+Nuit
+Mes films
+Télécommande du PC
+Rechercher...
+Lire dans VLC
+Autre appli
+Lire sur le PC
+Lien direct
+Aucun film dans ce dossier.
+Film introuvable.
+Entre le code affiché sur le PC.
+Ouvrir
+Code incorrect.
+Trop d'essais : attends une minute.
+Lien expiré : entre le nouveau code.
+Connexion...
+Partage redémarré : rescanne le QR code.
+PC injoignable (partage arrêté ?)
+Aucun film ouvert : choisis-en un dans la liste.
+Position
+Aucun
+min
+s
+Go
+Installer Lecteur Film
+Lecteur Film sera installé pour ton compte Windows, sans droits administrateur.
+Créer un raccourci sur le bureau
+Installer
+Installation en cours...
+Ferme d'abord le lecteur, puis réessaie.
+Échec :
+Réessayer
+C'est installé !\n\nPour ouvrir tes films directement avec ce lecteur, clique ci-dessous puis définis-le par défaut.
+Choisir par défaut...
+Désinstaller Lecteur Film ?\n\nTes films ne seront pas touchés.
+Lecteur Film est désinstallé.
+Décodage par la carte graphique
+[en=English]
+Play / pause
+Back 10 s
+Forward 10 s
+Open a movie
+Audio language
+Subtitles
+Share over Wi-Fi
+Picture format
+Picture settings
+Mute
+Unmute
+Full screen
+Exit full screen
+Language
+Automatic
+Drop a movie here\nor click to choose one
+This file can't be played:
+Video engine error:
+Choose a movie
+Videos
+All files
+Volume
+No subtitles
+Load a subtitle file...
+No audio track
+Original format
+Full screen (zoom, edges cropped)
+Full screen (stretched)
+No local network found.
+Sharing failed:
+Wi-Fi sharing
+Movie folder to share
+Scan the QR code with your phone, connected to the same network.
+Or open this address in its browser:
+then enter the code:
+Folder:
+Sharing continues if you close this window. It stops when the player closes.
+Stop sharing
+Change folder...
+Close
+Brightness
+Contrast
+Color
+Gamma
+Hue
+Warmth
+Dynamic contrast
+Normal
+Dynamic
+Cinema
+Night
+My movies
+PC remote control
+Search...
+Play in VLC
+Other app
+Play on PC
+Direct link
+No movies in this folder.
+Movie not found.
+Enter the code shown on the PC.
+Open
+Incorrect code.
+Too many attempts: wait one minute.
+Link expired: enter the new code.
+Connecting...
+Sharing restarted: scan the QR code again.
+PC unreachable (sharing stopped?)
+No movie open: choose one from the list.
+Position
+None
+min
+s
+GB
+Install Lecteur Film
+Lecteur Film will be installed for your Windows account, without administrator rights.
+Create a desktop shortcut
+Install
+Installing...
+Close the player first, then try again.
+Failed:
+Try again
+Installation complete!\n\nTo open your movies directly with this player, click below, then set it as default.
+Set as default...
+Uninstall Lecteur Film?\n\nYour movies won't be touched.
+Lecteur Film has been uninstalled.
+Decode with the graphics card
+[es=Español]
+Reproducir / pausa
+Retroceder 10 s
+Avanzar 10 s
+Abrir una película
+Idioma de audio
+Subtítulos
+Compartir por Wi-Fi
+Formato de imagen
+Ajustes de imagen
+Silenciar
+Activar sonido
+Pantalla completa
+Salir de pantalla completa
+Idioma
+Automático
+Arrastra una película aquí\no haz clic para elegir una
+No se puede reproducir este archivo:
+Error del motor de vídeo:
+Elegir una película
+Vídeos
+Todos los archivos
+Volumen
+Sin subtítulos
+Cargar un archivo de subtítulos...
+Ninguna pista de audio
+Formato original
+Pantalla completa (zoom, bordes recortados)
+Pantalla completa (imagen estirada)
+No se ha encontrado ninguna red local.
+No se puede compartir:
+Compartir por Wi-Fi
+Carpeta de películas para compartir
+Escanea el código QR con tu teléfono, conectado a la misma red.
+O abre esta dirección en su navegador:
+y escribe el código:
+Carpeta:
+Se sigue compartiendo aunque cierres esta ventana. Se detiene al cerrar el reproductor.
+Dejar de compartir
+Cambiar de carpeta...
+Cerrar
+Brillo
+Contraste
+Color
+Gamma
+Tono
+Calidez
+Contraste dinámico
+Normal
+Dinámico
+Cine
+Noche
+Mis películas
+Mando a distancia del PC
+Buscar...
+Ver en VLC
+Otra aplicación
+Ver en el PC
+Enlace directo
+No hay películas en esta carpeta.
+Película no encontrada.
+Escribe el código que aparece en el PC.
+Abrir
+Código incorrecto.
+Demasiados intentos: espera un minuto.
+Enlace caducado: escribe el nuevo código.
+Conectando...
+Se ha reiniciado: vuelve a escanear el código QR.
+PC no disponible (¿ya no se comparte?)
+Ninguna película abierta: elige una de la lista.
+Posición
+Ninguno
+min
+s
+GB
+Instalar Lecteur Film
+Lecteur Film se instalará para tu cuenta de Windows, sin permisos de administrador.
+Crear un acceso directo en el escritorio
+Instalar
+Instalando...
+Cierra primero el reproductor y vuelve a intentarlo.
+Error:
+Reintentar
+¡Instalado!\n\nPara abrir tus películas directamente con este reproductor, haz clic abajo y establécelo como predeterminado.
+Predeterminado...
+¿Desinstalar Lecteur Film?\n\nTus películas no se tocarán.
+Lecteur Film se ha desinstalado.
+Decodificar con la tarjeta gráfica
+[pt=Português]
+Reproduzir / pausar
+Recuar 10 s
+Avançar 10 s
+Abrir um filme
+Idioma do áudio
+Legendas
+Partilhar por Wi-Fi
+Formato da imagem
+Ajustes da imagem
+Silenciar
+Ativar o som
+Ecrã inteiro
+Sair do ecrã inteiro
+Idioma
+Automático
+Arraste um filme para aqui\nou clique para escolher um
+Não é possível reproduzir este ficheiro:
+Erro do motor de vídeo:
+Escolher um filme
+Vídeos
+Todos os ficheiros
+Volume
+Sem legendas
+Carregar um ficheiro de legendas...
+Nenhuma faixa de áudio
+Formato original
+Ecrã inteiro (zoom, margens cortadas)
+Ecrã inteiro (imagem esticada)
+Nenhuma rede local encontrada.
+Não é possível partilhar:
+Partilha por Wi-Fi
+Pasta de filmes a partilhar
+Leia o código QR com o telemóvel, ligado à mesma rede.
+Ou abra este endereço no navegador dele:
+e introduza o código:
+Pasta:
+A partilha continua se fechar esta janela. Termina quando fechar o leitor.
+Parar a partilha
+Mudar de pasta...
+Fechar
+Brilho
+Contraste
+Cor
+Gama
+Matiz
+Calor
+Contraste dinâmico
+Normal
+Dinâmico
+Cinema
+Noite
+Os meus filmes
+Comando do PC
+Procurar...
+Ver no VLC
+Outra aplicação
+Ver no PC
+Ligação direta
+Nenhum filme nesta pasta.
+Filme não encontrado.
+Introduza o código apresentado no PC.
+Abrir
+Código incorreto.
+Demasiadas tentativas: aguarde um minuto.
+Ligação expirada: introduza o novo código.
+A ligar...
+Partilha reiniciada: leia novamente o código QR.
+PC inacessível (partilha parada?)
+Nenhum filme aberto: escolha um na lista.
+Posição
+Nenhum
+min
+s
+GB
+Instalar o Lecteur Film
+O Lecteur Film será instalado na sua conta do Windows, sem direitos de administrador.
+Criar um atalho no ambiente de trabalho
+Instalar
+A instalar...
+Feche primeiro o leitor e tente novamente.
+Falhou:
+Tentar novamente
+Instalação concluída!\n\nPara abrir os filmes diretamente com este leitor, clique abaixo e defina-o como predefinido.
+Predefinir...
+Desinstalar o Lecteur Film?\n\nOs seus filmes não serão alterados.
+O Lecteur Film foi desinstalado.
+Descodificar com a placa gráfica
+[it=Italiano]
+Riproduci / pausa
+Indietro di 10 s
+Avanti di 10 s
+Apri un film
+Lingua audio
+Sottotitoli
+Condividi via Wi-Fi
+Formato immagine
+Impostazioni immagine
+Disattiva audio
+Riattiva audio
+Schermo intero
+Esci da schermo intero
+Lingua
+Automatica
+Trascina qui un film\no fai clic per sceglierne uno
+Impossibile riprodurre questo file:
+Errore del motore video:
+Scegli un film
+Video
+Tutti i file
+Volume
+Nessun sottotitolo
+Carica un file di sottotitoli...
+Nessuna traccia audio
+Formato originale
+Schermo intero (zoom, bordi tagliati)
+Schermo intero (immagine allungata)
+Nessuna rete locale trovata.
+Condivisione impossibile:
+Condivisione Wi-Fi
+Cartella di film da condividere
+Scansiona il codice QR con il telefono, connesso alla stessa rete.
+Oppure apri questo indirizzo nel suo browser:
+poi inserisci il codice:
+Cartella:
+La condivisione continua se chiudi questa finestra. Si interrompe con il lettore.
+Interrompi condivisione
+Cambia cartella...
+Chiudi
+Luminosità
+Contrasto
+Colore
+Gamma
+Tonalità
+Calore
+Contrasto dinamico
+Normale
+Dinamico
+Cinema
+Notte
+I miei film
+Telecomando del PC
+Cerca...
+Guarda in VLC
+Altra app
+Guarda sul PC
+Link diretto
+Nessun film in questa cartella.
+Film non trovato.
+Inserisci il codice mostrato sul PC.
+Apri
+Codice errato.
+Troppi tentativi: attendi un minuto.
+Link scaduto: inserisci il nuovo codice.
+Connessione...
+Condivisione riavviata: scansiona di nuovo il codice QR.
+PC non raggiungibile (condivisione interrotta?)
+Nessun film aperto: scegline uno dall'elenco.
+Posizione
+Nessuno
+min
+s
+GB
+Installa Lecteur Film
+Lecteur Film verrà installato per il tuo account Windows, senza diritti di amministratore.
+Crea un collegamento sul desktop
+Installa
+Installazione in corso...
+Chiudi prima il lettore, poi riprova.
+Errore:
+Riprova
+Installazione completata!\n\nPer aprire i film direttamente con questo lettore, fai clic qui sotto e impostalo come predefinito.
+Imposta predefinito...
+Disinstallare Lecteur Film?\n\nI tuoi film non verranno toccati.
+Lecteur Film è stato disinstallato.
+Decodifica con la scheda grafica
+[de=Deutsch]
+Wiedergabe / Pause
+10 s zurück
+10 s vor
+Film öffnen
+Audiosprache
+Untertitel
+Über WLAN freigeben
+Bildformat
+Bildeinstellungen
+Ton aus
+Ton ein
+Vollbild
+Vollbild beenden
+Sprache
+Automatisch
+Film hierher ziehen\noder klicken, um einen auszuwählen
+Diese Datei kann nicht abgespielt werden:
+Fehler der Video-Engine:
+Film auswählen
+Videos
+Alle Dateien
+Lautstärke
+Keine Untertitel
+Untertiteldatei laden...
+Keine Tonspur
+Originalformat
+Vollbild (Zoom, Ränder abgeschnitten)
+Vollbild (Bild gestreckt)
+Kein lokales Netzwerk gefunden.
+Freigabe nicht möglich:
+WLAN-Freigabe
+Freizugebender Filmordner
+Scanne den QR-Code mit deinem Handy, das mit demselben Netzwerk verbunden ist.
+Oder öffne diese Adresse in seinem Browser:
+und gib dann den Code ein:
+Ordner:
+Die Freigabe läuft weiter, wenn du dieses Fenster schließt. Sie endet mit dem Player.
+Freigabe beenden
+Ordner wechseln...
+Schließen
+Helligkeit
+Kontrast
+Farbe
+Gamma
+Farbton
+Wärme
+Dynamischer Kontrast
+Normal
+Dynamisch
+Kino
+Nacht
+Meine Filme
+PC-Fernbedienung
+Suchen...
+In VLC ansehen
+Andere App
+Am PC ansehen
+Direktlink
+Keine Filme in diesem Ordner.
+Film nicht gefunden.
+Gib den Code ein, der am PC angezeigt wird.
+Öffnen
+Falscher Code.
+Zu viele Versuche: Warte eine Minute.
+Link abgelaufen: Gib den neuen Code ein.
+Verbinden...
+Freigabe neu gestartet: Scanne den QR-Code erneut.
+PC nicht erreichbar (Freigabe beendet?)
+Kein Film geöffnet: Wähle einen aus der Liste.
+Position
+Keine
+Min.
+s
+GB
+Lecteur Film installieren
+Lecteur Film wird für dein Windows-Konto installiert, ohne Administratorrechte.
+Desktop-Verknüpfung erstellen
+Installieren
+Wird installiert...
+Schließe zuerst den Player und versuche es dann erneut.
+Fehlgeschlagen:
+Erneut versuchen
+Installation abgeschlossen!\n\nUm Filme direkt mit diesem Player zu öffnen, klicke unten und lege ihn als Standard fest.
+Als Standard festlegen...
+Lecteur Film deinstallieren?\n\nDeine Filme bleiben unverändert.
+Lecteur Film wurde deinstalliert.
+Dekodierung mit der Grafikkarte
+[nl=Nederlands]
+Afspelen / pauzeren
+10 s terug
+10 s vooruit
+Film openen
+Audiotaal
+Ondertitels
+Delen via wifi
+Beeldformaat
+Beeldinstellingen
+Geluid uit
+Geluid aan
+Volledig scherm
+Volledig scherm sluiten
+Taal
+Automatisch
+Sleep een film hierheen\nof klik om er een te kiezen
+Dit bestand kan niet worden afgespeeld:
+Fout in de video-engine:
+Kies een film
+Video's
+Alle bestanden
+Volume
+Geen ondertitels
+Ondertitelbestand laden...
+Geen audiospoor
+Oorspronkelijk formaat
+Volledig scherm (zoom, randen afgesneden)
+Volledig scherm (uitgerekt beeld)
+Geen lokaal netwerk gevonden.
+Delen is niet mogelijk:
+Delen via wifi
+Filmmap om te delen
+Scan de QR-code met je telefoon, verbonden met hetzelfde netwerk.
+Of open dit adres in de browser ervan:
+en voer de code in:
+Map:
+Het delen gaat door als je dit venster sluit. Het stopt samen met de speler.
+Stoppen met delen
+Andere map...
+Sluiten
+Helderheid
+Contrast
+Kleur
+Gamma
+Tint
+Warmte
+Dynamisch contrast
+Normaal
+Dynamisch
+Bioscoop
+Nacht
+Mijn films
+Afstandsbediening pc
+Zoeken...
+Afspelen in VLC
+Andere app
+Afspelen op pc
+Directe link
+Geen films in deze map.
+Film niet gevonden.
+Voer de code in die op de pc staat.
+Openen
+Onjuiste code.
+Te veel pogingen: wacht een minuut.
+Link verlopen: voer de nieuwe code in.
+Verbinden...
+Delen is herstart: scan de QR-code opnieuw.
+Pc niet bereikbaar (delen gestopt?)
+Geen film geopend: kies er een uit de lijst.
+Positie
+Geen
+min
+s
+GB
+Lecteur Film installeren
+Lecteur Film wordt geïnstalleerd voor je Windows-account, zonder beheerdersrechten.
+Snelkoppeling op het bureaublad maken
+Installeren
+Bezig met installeren...
+Sluit eerst de speler en probeer het opnieuw.
+Mislukt:
+Opnieuw proberen
+Installatie voltooid!\n\nKlik hieronder en stel deze speler in als standaard om je films er direct mee te openen.
+Als standaard instellen...
+Lecteur Film verwijderen?\n\nJe films blijven ongewijzigd.
+Lecteur Film is verwijderd.
+Decoderen met de grafische kaart
+[pl=Polski]
+Odtwarzaj / pauza
+Cofnij o 10 s
+Do przodu o 10 s
+Otwórz film
+Język dźwięku
+Napisy
+Udostępnij przez Wi-Fi
+Format obrazu
+Ustawienia obrazu
+Wycisz
+Włącz dźwięk
+Pełny ekran
+Zamknij pełny ekran
+Język
+Automatycznie
+Przeciągnij tu film\nlub kliknij, aby wybrać
+Nie można odtworzyć tego pliku:
+Błąd silnika wideo:
+Wybierz film
+Filmy
+Wszystkie pliki
+Głośność
+Bez napisów
+Wczytaj plik z napisami...
+Brak ścieżki dźwiękowej
+Format oryginalny
+Pełny ekran (zoom, przycięte brzegi)
+Pełny ekran (obraz rozciągnięty)
+Nie znaleziono sieci lokalnej.
+Nie można udostępnić:
+Udostępnianie przez Wi-Fi
+Folder z filmami do udostępnienia
+Zeskanuj kod QR telefonem połączonym z tą samą siecią.
+Lub otwórz ten adres w jego przeglądarce:
+i wpisz kod:
+Folder:
+Udostępnianie trwa po zamknięciu tego okna. Kończy się wraz z odtwarzaczem.
+Zakończ udostępnianie
+Zmień folder...
+Zamknij
+Jasność
+Kontrast
+Kolor
+Gamma
+Odcień
+Ciepło barw
+Kontrast dynamiczny
+Normalny
+Dynamiczny
+Kino
+Noc
+Moje filmy
+Pilot do komputera
+Szukaj...
+Odtwórz w VLC
+Inna aplikacja
+Odtwórz na komputerze
+Link bezpośredni
+Brak filmów w tym folderze.
+Nie znaleziono filmu.
+Wpisz kod wyświetlany na komputerze.
+Otwórz
+Nieprawidłowy kod.
+Zbyt wiele prób: odczekaj minutę.
+Link wygasł: wpisz nowy kod.
+Łączenie...
+Udostępnianie uruchomiono ponownie: zeskanuj kod QR jeszcze raz.
+Komputer niedostępny (udostępnianie zakończone?)
+Brak otwartego filmu: wybierz go z listy.
+Pozycja
+Brak
+min
+s
+GB
+Zainstaluj Lecteur Film
+Lecteur Film zostanie zainstalowany dla Twojego konta Windows, bez uprawnień administratora.
+Utwórz skrót na pulpicie
+Zainstaluj
+Instalowanie...
+Najpierw zamknij odtwarzacz, a potem spróbuj ponownie.
+Niepowodzenie:
+Spróbuj ponownie
+Zainstalowano!\n\nAby otwierać filmy bezpośrednio w tym odtwarzaczu, kliknij poniżej i ustaw go jako domyślny.
+Ustaw jako domyślny...
+Odinstalować Lecteur Film?\n\nTwoje filmy pozostaną nienaruszone.
+Lecteur Film został odinstalowany.
+Dekodowanie kartą graficzną
+[tr=Türkçe]
+Oynat / duraklat
+10 sn geri
+10 sn ileri
+Film aç
+Ses dili
+Altyazılar
+Wi-Fi ile paylaş
+Görüntü biçimi
+Görüntü ayarları
+Sesi kapat
+Sesi aç
+Tam ekran
+Tam ekrandan çık
+Dil
+Otomatik
+Bir filmi buraya sürükle\nveya seçmek için tıkla
+Bu dosya oynatılamıyor:
+Video motoru hatası:
+Film seç
+Videolar
+Tüm dosyalar
+Ses düzeyi
+Altyazı yok
+Altyazı dosyası yükle...
+Ses parçası yok
+Özgün biçim
+Tam ekran (yakınlaştırma, kenarlar kırpılır)
+Tam ekran (görüntü esnetilir)
+Yerel ağ bulunamadı.
+Paylaşılamıyor:
+Wi-Fi paylaşımı
+Paylaşılacak film klasörü
+QR kodunu aynı ağa bağlı telefonunla tara.
+Veya bu adresi telefonun tarayıcısında aç:
+ve kodu gir:
+Klasör:
+Bu pencereyi kapatsan da paylaşım sürer. Oynatıcı kapanınca durur.
+Paylaşımı durdur
+Klasörü değiştir...
+Kapat
+Parlaklık
+Kontrast
+Renk
+Gama
+Ton
+Sıcaklık
+Dinamik kontrast
+Normal
+Dinamik
+Sinema
+Gece
+Filmlerim
+PC kumandası
+Ara...
+VLC'de oynat
+Başka uygulama
+PC'de oynat
+Doğrudan bağlantı
+Bu klasörde film yok.
+Film bulunamadı.
+PC'de görünen kodu gir.
+Aç
+Kod yanlış.
+Çok fazla deneme: bir dakika bekle.
+Bağlantının süresi doldu: yeni kodu gir.
+Bağlanıyor...
+Paylaşım yeniden başladı: QR kodunu tekrar tara.
+PC'ye ulaşılamıyor (paylaşım durduruldu mu?)
+Açık film yok: listeden bir film seç.
+Konum
+Yok
+dk
+sn
+GB
+Lecteur Film'i yükle
+Lecteur Film, yönetici izni olmadan Windows hesabın için yüklenecek.
+Masaüstü kısayolu oluştur
+Yükle
+Yükleniyor...
+Önce oynatıcıyı kapat, sonra tekrar dene.
+Başarısız:
+Tekrar dene
+Yüklendi!\n\nFilmlerini doğrudan bu oynatıcıyla açmak için aşağıya tıkla ve varsayılan yap.
+Varsayılan yap...
+Lecteur Film kaldırılsın mı?\n\nFilmlerine dokunulmayacak.
+Lecteur Film kaldırıldı.
+Ekran kartıyla kod çözme
+[ru=Русский]
+Воспроизведение / пауза
+Назад на 10 с
+Вперёд на 10 с
+Открыть фильм
+Язык аудио
+Субтитры
+Общий доступ по Wi-Fi
+Формат изображения
+Настройки изображения
+Выключить звук
+Включить звук
+Полный экран
+Выйти из полного экрана
+Язык
+Автоматически
+Перетащите фильм сюда\nили нажмите, чтобы выбрать
+Не удаётся воспроизвести файл:
+Ошибка видеодвижка:
+Выберите фильм
+Видео
+Все файлы
+Громкость
+Без субтитров
+Загрузить файл субтитров...
+Нет аудиодорожки
+Исходный формат
+Полный экран (увеличение, края обрезаны)
+Полный экран (растянутое изображение)
+Локальная сеть не найдена.
+Не удалось открыть доступ:
+Доступ по Wi-Fi
+Папка с фильмами для общего доступа
+Отсканируйте QR-код телефоном, подключённым к той же сети.
+Или откройте этот адрес в его браузере:
+и введите код:
+Папка:
+Доступ сохранится, если закрыть это окно. Он прекратится при закрытии плеера.
+Закрыть доступ
+Сменить папку...
+Закрыть
+Яркость
+Контраст
+Цвет
+Гамма
+Оттенок
+Теплота
+Динамический контраст
+Обычный
+Яркий
+Кино
+Ночь
+Мои фильмы
+Пульт для ПК
+Поиск...
+Смотреть в VLC
+Другое приложение
+Смотреть на ПК
+Прямая ссылка
+В этой папке нет фильмов.
+Фильм не найден.
+Введите код, показанный на ПК.
+Открыть
+Неверный код.
+Слишком много попыток: подождите минуту.
+Ссылка устарела: введите новый код.
+Подключение...
+Доступ перезапущен: отсканируйте QR-код ещё раз.
+ПК недоступен (доступ закрыт?)
+Фильм не открыт: выберите его из списка.
+Позиция
+Нет
+мин
+с
+ГБ
+Установка Lecteur Film
+Lecteur Film будет установлен для вашей учётной записи Windows без прав администратора.
+Создать ярлык на рабочем столе
+Установить
+Установка...
+Сначала закройте плеер, затем повторите попытку.
+Ошибка:
+Повторить
+Установлено!\n\nЧтобы открывать фильмы сразу в этом плеере, нажмите ниже и назначьте его по умолчанию.
+По умолчанию...
+Удалить Lecteur Film?\n\nВаши фильмы не будут затронуты.
+Lecteur Film удалён.
+Декодирование видеокартой
+[uk=Українська]
+Відтворення / пауза
+Назад на 10 с
+Вперед на 10 с
+Відкрити фільм
+Мова аудіо
+Субтитри
+Спільний доступ через Wi-Fi
+Формат зображення
+Налаштування зображення
+Вимкнути звук
+Увімкнути звук
+Повний екран
+Вийти з повного екрана
+Мова
+Автоматично
+Перетягніть фільм сюди\nабо натисніть, щоб вибрати
+Не вдається відтворити файл:
+Помилка відеорушія:
+Виберіть фільм
+Відео
+Усі файли
+Гучність
+Без субтитрів
+Завантажити файл субтитрів...
+Немає аудіодоріжки
+Оригінальний формат
+Повний екран (збільшення, краї обрізано)
+Повний екран (розтягнуте зображення)
+Локальну мережу не знайдено.
+Не вдалося відкрити доступ:
+Доступ через Wi-Fi
+Папка з фільмами для спільного доступу
+Відскануйте QR-код телефоном, підключеним до тієї ж мережі.
+Або відкрийте цю адресу в його браузері:
+і введіть код:
+Папка:
+Доступ збережеться, якщо закрити це вікно. Він припиниться із закриттям програвача.
+Закрити доступ
+Змінити папку...
+Закрити
+Яскравість
+Контраст
+Колір
+Гамма
+Відтінок
+Теплота
+Динамічний контраст
+Звичайний
+Яскравий
+Кіно
+Ніч
+Мої фільми
+Пульт для ПК
+Пошук...
+Дивитися у VLC
+Інший застосунок
+Дивитися на ПК
+Пряме посилання
+У цій папці немає фільмів.
+Фільм не знайдено.
+Введіть код, показаний на ПК.
+Відкрити
+Неправильний код.
+Забагато спроб: зачекайте хвилину.
+Посилання застаріло: введіть новий код.
+Підключення...
+Доступ перезапущено: відскануйте QR-код ще раз.
+ПК недоступний (доступ закрито?)
+Фільм не відкрито: виберіть його зі списку.
+Позиція
+Немає
+хв
+с
+ГБ
+Встановлення Lecteur Film
+Lecteur Film буде встановлено для вашого облікового запису Windows без прав адміністратора.
+Створити ярлик на робочому столі
+Встановити
+Встановлення...
+Спочатку закрийте програвач, а потім спробуйте ще раз.
+Помилка:
+Спробувати ще раз
+Встановлено!\n\nЩоб відкривати фільми одразу в цьому програвачі, натисніть нижче й зробіть його типовим.
+Зробити типовим...
+Видалити Lecteur Film?\n\nВаші фільми залишаться недоторканими.
+Lecteur Film видалено.
+Декодування відеокартою
+[ar=العربية]
+تشغيل / إيقاف مؤقت
+رجوع 10 ثوانٍ
+تقديم 10 ثوانٍ
+فتح فيلم
+لغة الصوت
+الترجمة
+مشاركة عبر Wi-Fi
+أبعاد الصورة
+إعدادات الصورة
+كتم الصوت
+إلغاء كتم الصوت
+ملء الشاشة
+الخروج من ملء الشاشة
+اللغة
+تلقائي
+اسحب فيلمًا إلى هنا\nأو انقر لاختيار فيلم
+تعذّر تشغيل هذا الملف:
+خطأ في محرك الفيديو:
+اختر فيلمًا
+مقاطع الفيديو
+كل الملفات
+مستوى الصوت
+بدون ترجمة
+تحميل ملف ترجمة...
+لا يوجد مسار صوتي
+الأبعاد الأصلية
+ملء الشاشة (تكبير مع قص الحواف)
+ملء الشاشة (تمديد الصورة)
+لم يتم العثور على شبكة محلية.
+تعذّرت المشاركة:
+المشاركة عبر Wi-Fi
+مجلد الأفلام المراد مشاركته
+امسح رمز QR بهاتفك المتصل بالشبكة نفسها.
+أو افتح هذا العنوان في متصفح الهاتف:
+ثم أدخل الرمز:
+المجلد:
+تستمر المشاركة إذا أغلقت هذه النافذة، وتتوقف عند إغلاق المشغّل.
+إيقاف المشاركة
+تغيير المجلد...
+إغلاق
+السطوع
+التباين
+اللون
+غاما
+درجة اللون
+الدفء
+التباين الديناميكي
+عادي
+ديناميكي
+سينما
+ليلي
+أفلامي
+التحكم بالكمبيوتر عن بُعد
+بحث...
+تشغيل في VLC
+تطبيق آخر
+تشغيل على الكمبيوتر
+رابط مباشر
+لا توجد أفلام في هذا المجلد.
+لم يتم العثور على الفيلم.
+أدخل الرمز الظاهر على الكمبيوتر.
+فتح
+الرمز غير صحيح.
+محاولات كثيرة جدًا: انتظر دقيقة.
+انتهت صلاحية الرابط: أدخل الرمز الجديد.
+جارٍ الاتصال...
+أُعيد تشغيل المشاركة: امسح رمز QR مجددًا.
+تعذّر الوصول إلى الكمبيوتر (هل توقفت المشاركة؟)
+لا يوجد فيلم مفتوح: اختر فيلمًا من القائمة.
+الموضع
+بدون
+د
+ث
+غ.ب
+تثبيت Lecteur Film
+سيتم تثبيت Lecteur Film لحسابك في Windows دون صلاحيات المسؤول.
+إنشاء اختصار على سطح المكتب
+تثبيت
+جارٍ التثبيت...
+أغلق المشغّل أولًا ثم أعد المحاولة.
+فشل:
+إعادة المحاولة
+اكتمل التثبيت!\n\nلفتح أفلامك مباشرة بهذا المشغّل، انقر أدناه ثم عيّنه كتطبيق افتراضي.
+تعيين كافتراضي...
+هل تريد إزالة Lecteur Film؟\n\nلن يتم المساس بأفلامك.
+تمت إزالة Lecteur Film.
+فك الترميز ببطاقة الرسومات
+[hi=हिन्दी]
+चलाएँ / रोकें
+10 से. पीछे
+10 से. आगे
+फ़िल्म खोलें
+ऑडियो भाषा
+उपशीर्षक
+वाई-फ़ाई पर साझा करें
+चित्र का आकार
+चित्र सेटिंग
+आवाज़ बंद करें
+आवाज़ चालू करें
+पूर्ण स्क्रीन
+पूर्ण स्क्रीन से बाहर निकलें
+भाषा
+स्वचालित
+फ़िल्म यहाँ खींचें\nया चुनने के लिए क्लिक करें
+यह फ़ाइल नहीं चलाई जा सकती:
+वीडियो इंजन की त्रुटि:
+फ़िल्म चुनें
+वीडियो
+सभी फ़ाइलें
+आवाज़
+कोई उपशीर्षक नहीं
+उपशीर्षक फ़ाइल लोड करें...
+कोई ऑडियो ट्रैक नहीं
+मूल आकार
+पूर्ण स्क्रीन (ज़ूम, किनारे कटे हुए)
+पूर्ण स्क्रीन (खिंचा हुआ चित्र)
+कोई स्थानीय नेटवर्क नहीं मिला।
+साझा नहीं किया जा सका:
+वाई-फ़ाई साझाकरण
+साझा करने के लिए फ़िल्म फ़ोल्डर
+उसी नेटवर्क से जुड़े अपने फ़ोन से QR कोड स्कैन करें।
+या फ़ोन के ब्राउज़र में यह पता खोलें:
+फिर कोड डालें:
+फ़ोल्डर:
+यह विंडो बंद करने पर भी साझाकरण जारी रहता है। प्लेयर बंद होने पर यह रुक जाता है।
+साझाकरण रोकें
+फ़ोल्डर बदलें...
+बंद करें
+चमक
+कंट्रास्ट
+रंग
+गामा
+रंगत
+गर्माहट
+डायनामिक कंट्रास्ट
+सामान्य
+डायनामिक
+सिनेमा
+रात
+मेरी फ़िल्में
+पीसी रिमोट कंट्रोल
+खोजें...
+VLC में चलाएँ
+दूसरा ऐप
+पीसी पर चलाएँ
+सीधा लिंक
+इस फ़ोल्डर में कोई फ़िल्म नहीं है।
+फ़िल्म नहीं मिली।
+पीसी पर दिखाया गया कोड डालें।
+खोलें
+गलत कोड।
+बहुत अधिक प्रयास: एक मिनट रुकें।
+लिंक की अवधि समाप्त: नया कोड डालें।
+कनेक्ट हो रहा है...
+साझाकरण फिर से शुरू हुआ: QR कोड दोबारा स्कैन करें।
+पीसी से संपर्क नहीं हो रहा (साझाकरण बंद है?)
+कोई फ़िल्म खुली नहीं है: सूची से एक चुनें।
+स्थिति
+कोई नहीं
+मि.
+से.
+GB
+Lecteur Film इंस्टॉल करें
+Lecteur Film आपके Windows खाते के लिए, एडमिन अधिकारों के बिना इंस्टॉल होगा।
+डेस्कटॉप शॉर्टकट बनाएँ
+इंस्टॉल करें
+इंस्टॉल हो रहा है...
+पहले प्लेयर बंद करें, फिर दोबारा कोशिश करें।
+विफल:
+दोबारा कोशिश करें
+इंस्टॉल हो गया!\n\nअपनी फ़िल्में सीधे इस प्लेयर में खोलने के लिए नीचे क्लिक करें और इसे डिफ़ॉल्ट बनाएँ।
+डिफ़ॉल्ट बनाएँ...
+Lecteur Film अनइंस्टॉल करें?\n\nआपकी फ़िल्मों को कुछ नहीं होगा।
+Lecteur Film अनइंस्टॉल हो गया।
+ग्राफ़िक्स कार्ड से डिकोड करें
+[zh=中文]
+播放 / 暂停
+后退 10 秒
+前进 10 秒
+打开电影
+音频语言
+字幕
+通过 Wi-Fi 共享
+画面比例
+画面设置
+静音
+取消静音
+全屏
+退出全屏
+语言
+自动
+将电影拖到此处\n或点击选择电影
+无法播放此文件：
+视频引擎错误：
+选择电影
+视频
+所有文件
+音量
+无字幕
+加载字幕文件...
+没有音轨
+原始比例
+全屏（放大，裁剪边缘）
+全屏（拉伸画面）
+未找到本地网络。
+无法共享：
+Wi-Fi 共享
+要共享的电影文件夹
+请用连接到同一网络的手机扫描二维码。
+或在手机浏览器中打开此地址：
+然后输入代码：
+文件夹：
+关闭此窗口后共享仍会继续，关闭播放器后停止。
+停止共享
+更改文件夹...
+关闭
+亮度
+对比度
+色彩
+伽马
+色调
+暖色
+动态对比度
+标准
+鲜艳
+影院
+夜间
+我的电影
+电脑遥控器
+搜索...
+在 VLC 中播放
+其他应用
+在电脑上播放
+直接链接
+此文件夹中没有电影。
+未找到电影。
+请输入电脑上显示的代码。
+打开
+代码错误。
+尝试次数过多：请等待一分钟。
+链接已过期：请输入新代码。
+正在连接...
+共享已重新启动：请重新扫描二维码。
+无法连接电脑（共享已停止？）
+没有打开的电影：请从列表中选择。
+位置
+无
+分钟
+秒
+GB
+安装 Lecteur Film
+Lecteur Film 将安装到你的 Windows 帐户，无需管理员权限。
+创建桌面快捷方式
+安装
+正在安装...
+请先关闭播放器，然后重试。
+失败：
+重试
+安装完成！\n\n要直接用此播放器打开电影，请点击下方按钮并将其设为默认。
+设为默认...
+要卸载 Lecteur Film 吗？\n\n你的电影不会受到影响。
+Lecteur Film 已卸载。
+使用显卡解码
+[ja=日本語]
+再生 / 一時停止
+10 秒戻る
+10 秒進む
+映画を開く
+音声言語
+字幕
+Wi-Fi で共有
+画面サイズ
+画質設定
+ミュート
+ミュート解除
+全画面
+全画面を終了
+言語
+自動
+ここに映画をドラッグ\nまたはクリックして選択
+このファイルを再生できません:
+動画エンジンのエラー:
+映画を選択
+動画
+すべてのファイル
+音量
+字幕なし
+字幕ファイルを読み込む...
+音声トラックなし
+元の比率
+全画面（拡大、端を切り取り）
+全画面（引き伸ばし）
+ローカルネットワークが見つかりません。
+共有できません:
+Wi-Fi 共有
+共有する映画フォルダー
+同じネットワークに接続したスマホで QR コードを読み取ってください。
+または、スマホのブラウザーでこのアドレスを開き:
+次のコードを入力:
+フォルダー:
+このウィンドウを閉じても共有は続きます。プレーヤーを閉じると停止します。
+共有を停止
+フォルダーを変更...
+閉じる
+明るさ
+コントラスト
+色の濃さ
+ガンマ
+色合い
+暖かさ
+動的コントラスト
+標準
+ダイナミック
+シネマ
+夜間
+マイ映画
+PC リモコン
+検索...
+VLC で再生
+他のアプリ
+PC で再生
+直接リンク
+このフォルダーに映画はありません。
+映画が見つかりません。
+PC に表示されているコードを入力してください。
+開く
+コードが違います。
+試行回数が多すぎます。1 分お待ちください。
+リンクの期限切れです。新しいコードを入力してください。
+接続中...
+共有が再開されました。QR コードをもう一度読み取ってください。
+PC に接続できません（共有が停止中？）
+映画が開かれていません。一覧から選んでください。
+位置
+なし
+分
+秒
+GB
+Lecteur Film のインストール
+Lecteur Film を、管理者権限なしでお使いの Windows アカウントにインストールします。
+デスクトップにショートカットを作成
+インストール
+インストール中...
+先にプレーヤーを閉じてから、もう一度お試しください。
+失敗:
+再試行
+インストールが完了しました！\n\n映画を直接このプレーヤーで開くには、下をクリックして既定に設定してください。
+既定に設定...
+Lecteur Film をアンインストールしますか？\n\n映画ファイルには影響しません。
+Lecteur Film をアンインストールしました。
+グラフィックカードでデコード
+[ko=한국어]
+재생 / 일시정지
+10초 뒤로
+10초 앞으로
+영화 열기
+오디오 언어
+자막
+Wi-Fi로 공유
+화면 비율
+화면 설정
+음소거
+음소거 해제
+전체 화면
+전체 화면 종료
+언어
+자동
+여기로 영화를 끌어다 놓거나\n클릭하여 선택하세요
+이 파일을 재생할 수 없습니다:
+비디오 엔진 오류:
+영화 선택
+동영상
+모든 파일
+볼륨
+자막 없음
+자막 파일 불러오기...
+오디오 트랙 없음
+원본 비율
+전체 화면 (확대, 가장자리 잘림)
+전체 화면 (화면 늘이기)
+로컬 네트워크를 찾을 수 없습니다.
+공유할 수 없습니다:
+Wi-Fi 공유
+공유할 영화 폴더
+같은 네트워크에 연결된 휴대폰으로 QR 코드를 스캔하세요.
+또는 휴대폰 브라우저에서 이 주소를 열고:
+다음 코드를 입력하세요:
+폴더:
+이 창을 닫아도 공유는 계속되며, 플레이어를 닫으면 중지됩니다.
+공유 중지
+폴더 변경...
+닫기
+밝기
+대비
+색상
+감마
+색조
+따뜻함
+동적 대비
+표준
+다이내믹
+시네마
+야간
+내 영화
+PC 리모컨
+검색...
+VLC에서 재생
+다른 앱
+PC에서 재생
+직접 링크
+이 폴더에 영화가 없습니다.
+영화를 찾을 수 없습니다.
+PC에 표시된 코드를 입력하세요.
+열기
+코드가 올바르지 않습니다.
+시도 횟수가 너무 많습니다. 1분 동안 기다리세요.
+링크가 만료되었습니다. 새 코드를 입력하세요.
+연결 중...
+공유가 다시 시작되었습니다. QR 코드를 다시 스캔하세요.
+PC에 연결할 수 없습니다 (공유가 중지되었나요?)
+열린 영화가 없습니다. 목록에서 선택하세요.
+위치
+없음
+분
+초
+GB
+Lecteur Film 설치
+Lecteur Film이 관리자 권한 없이 사용자의 Windows 계정에 설치됩니다.
+바탕 화면 바로 가기 만들기
+설치
+설치 중...
+먼저 플레이어를 닫은 후 다시 시도하세요.
+실패:
+다시 시도
+설치되었습니다!\n\n영화를 이 플레이어로 바로 열려면 아래를 클릭하고 기본 앱으로 설정하세요.
+기본값으로 설정...
+Lecteur Film을 제거할까요?\n\n영화 파일은 그대로 유지됩니다.
+Lecteur Film이 제거되었습니다.
+그래픽 카드로 디코딩

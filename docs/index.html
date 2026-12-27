@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lecteur Film</title>
+<meta name="description" content="Un lecteur vidéo léger pour Windows : films 4K HDR, partage Wi-Fi vers le téléphone par QR code, télécommande, réglages d'image et 16 langues.">
+<link rel="icon" href="icone.ico">
+<style>
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:500 900;font-stretch:112%;font-display:swap}
+:root{color-scheme:light dark;--o:#ff8800;--k:#1c1c20;--bg:light-dark(#fff,#1c1c20);--ink:light-dark(#1c1c20,#f4f1ec);--soft:light-dark(#5b5a60,#b9b6b0);--line:light-dark(#d9d7d3,#45444a)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.btn,nav{font-family:Archivo,"Segoe UI",sans-serif;font-stretch:112%}
+h1{font-size:clamp(36px,5vw,52px);line-height:1.03;font-weight:850;margin:0 0 18px;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.08;font-weight:800;margin:0 0 28px;text-wrap:balance}
+h3{font-size:20px;font-weight:750;margin:0 0 6px;line-height:1.25}
+p{margin:0 0 14px;max-width:64ch}a{color:inherit;text-underline-offset:3px}
+.band{padding-block:clamp(44px,6vw,84px);padding-inline:max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.o{background:var(--o);color:var(--k)}.k{background:#1c1c20;color:#f4f1ec}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;font-weight:650;font-size:16px;margin-bottom:clamp(28px,4vw,56px)}
+nav b{margin-inline-end:auto;font-size:19px;font-weight:850}nav a{padding:10px 0;text-decoration:none}nav a:hover{text-decoration:underline}
+.top{padding-top:18px}.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,64px);align-items:center}
+.btn{display:inline-block;background:var(--k);color:#fff;font-weight:750;font-size:18px;padding:16px 26px;border-radius:12px;text-decoration:none}.btn:hover{background:#000}
+.small{font-size:15px;margin-top:14px}
+.stage{position:relative;padding:0 0 34px}
+.win{background:#1c1c20;border-radius:14px;overflow:hidden;box-shadow:14px 16px 0 #c96500;color:#eee}
+.win header{display:flex;justify-content:space-between;padding:9px 14px;font-size:13px}.win svg{display:block;width:100%}
+.ctl{padding:10px 14px 14px;font-size:13px}.seek{height:5px;background:#4b4b50;border-radius:3px;margin-bottom:12px}.seek i{display:block;width:38%;height:100%;background:var(--o);border-radius:3px}
+.pre{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-inline-end:26%}
+.pre button{font:600 14px "Segoe UI",sans-serif;min-height:44px;padding:0 13px;border-radius:9px;border:1px solid #5a5a62;background:none;color:#fff;cursor:pointer}.pre button[aria-pressed=true]{background:var(--o);border-color:var(--o);color:#1c1c20}
+.tel{position:absolute;right:-6px;bottom:0;width:23%;min-width:124px;max-width:150px;background:#1c1c20;border:5px solid #08080a;border-radius:20px;padding:14px 9px 16px;color:#eee;font-size:13px;box-shadow:8px 9px 0 #c96500}
+.tel div{display:flex;gap:5px;margin-top:8px}.tel span{flex:1;background:#3a3a42;border-radius:6px;text-align:center;padding:6px 0}.tel .p{background:var(--o);height:38px;display:grid;place-items:center}
+.f{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px clamp(24px,4vw,56px)}.f>div{border-top:3px solid var(--o);padding-top:16px}
+.f ul{margin:0;padding:0;list-style:none}.f li{padding:7px 0;border-bottom:1px solid var(--line)}.f li:last-child{border:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px)}
+ol{margin:0;padding-inline-start:1.3em}ol li{padding:6px 0 6px 6px}ol li::marker{font-weight:800;color:var(--o)}
+.lang{font:750 clamp(20px,2.6vw,30px)/1.5 Archivo,"Segoe UI",sans-serif;max-width:none;margin:0}
+.keys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 28px;margin:0}.keys div{display:flex;gap:12px;align-items:center}.keys dt{flex:none;min-width:44px;text-align:center;border:1.5px solid currentColor;border-bottom-width:4px;border-radius:8px;padding:5px 10px;font-weight:700}.keys dd{margin:0}
+code{font:14px/1.5 Consolas,monospace;overflow-wrap:anywhere}footer{font-size:15px}footer p{max-width:80ch}
+@media(max-width:900px){.hero,.two{grid-template-columns:minmax(0,1fr)}.f,.keys{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.f,.keys{grid-template-columns:minmax(0,1fr)}.pre{padding-inline-end:132px}.stage{margin-inline-end:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<div class="band o top"><div class="in">
+<nav aria-label="Principal"><b>Lecteur Film</b><a href="#fonctions">Fonctionnalités</a><a href="#telephone">Téléphone</a><a href="#installer">Installer</a></nav>
+<main class="hero"><div>
+<h1>Tes films sur le PC, ou sur ton téléphone</h1>
+<p>Un lecteur vidéo léger pour Windows. Il lit la 4K HDR et envoie tes films vers ton téléphone avec un simple QR code.</p>
+<p style="margin-top:26px"><a class="btn" href="https://github.com/Naiker03/lecteur-film/releases/latest/download/Installer-LecteurFilm.exe">Télécharger pour Windows</a></p>
+<p class="small">Gratuit. Version 1.4, 48 Mo, Windows 10 ou 11 en 64 bits. Sans droits administrateur.</p>
+<p class="small">Essaie les modes d'image sur l'illustration : l'aperçu est simplifié.</p>
+</div>
+<div class="stage"><div class="win"><header><span>Lecteur Film</span><span aria-hidden="true">&#8211; &nbsp; &#9633; &nbsp; &#215;</span></header>
+<svg id="scene" viewBox="0 0 800 400" role="img" aria-label="Illustration : un phare au crépuscule, affiché dans le lecteur">
+<defs><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#27406b"/><stop offset=".6" stop-color="#b0688a"/><stop offset="1" stop-color="#f2a37a"/></linearGradient><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a5a86"/><stop offset="1" stop-color="#1b2a4c"/></linearGradient><linearGradient id="c" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#ffe9b0" stop-opacity=".85"/><stop offset="1" stop-color="#ffe9b0" stop-opacity="0"/></linearGradient></defs>
+<path fill="url(#a)" d="M0 0h800v290H0z"/><circle cx="210" cy="244" r="42" fill="#ffe0b3"/>
+<path fill="#8d6590" d="M0 262q90-34 190-12t210-8 220 14 180-14v50H0z"/><path fill="url(#b)" d="M0 284h800v116H0z"/>
+<path stroke="#ffd2a6" stroke-width="4" stroke-linecap="round" d="M176 304h70M160 322h98M186 342h50M200 362h26" opacity=".8"/>
+<path fill="url(#c)" d="M566 112L60 30v120z"/>
+<path fill="#1d2440" d="M430 400q30-84 96-92 60-14 118 4 70 4 156 58v30z"/><path fill="#33395c" d="M526 308q60-14 118 4 70 4 156 58-90-34-150-34-70-2-124-28z"/>
+<path fill="#f3e6dc" d="M552 312l10-170h40l12 170z"/><path fill="#b9a3b0" d="M584 142h18l12 170h-24z"/><path fill="#d2483c" d="M559 190h46l3 40h-51zM554 268h56l3 40h-61z"/><path fill="#94303a" d="M587 190h18l3 40h-19zM591 268h19l3 40h-20z"/>
+<path fill="#1d2440" d="M552 134h60v9h-60z"/><path fill="#ffe9b0" d="M564 100h36v34h-36z"/><path fill="#1d2440" d="M558 100q24-34 48 0z"/>
+</svg>
+<div class="ctl"><div class="seek"><i></i></div><div class="pre" role="group" aria-label="Essayer les modes d'image"><button id="m0" aria-pressed="true">Normal</button><button id="m1" aria-pressed="false">Dynamique</button><button id="m2" aria-pressed="false">Cinéma</button><button id="m3" aria-pressed="false">Nuit</button></div></div></div>
+<div class="tel" aria-hidden="true"><b>Télécommande</b><div class="seek" style="margin:12px 0 0"><i></i></div><div><span>&minus;10 s</span><span>+10 s</span></div><div><span class="p"><svg width="16" height="16" viewBox="0 0 16 16"><path fill="#1c1c20" d="M2 1h4v14H2zM10 1h4v14h-4z"/></svg></span></div></div>
+</div></main>
+</div></div>
+
+<section class="band" id="fonctions"><div class="in"><h2>Tout ce qu'il sait faire</h2><div class="f">
+<div><h3>Lecture</h3><ul><li>MKV, MP4, AVI, MOV, WebM, WMV, TS, FLV et d'autres</li><li>4K, HDR, HDR10+ et Dolby Vision</li><li>HEVC, AV1, H.264</li><li>Son 5.1 et 7.1, si ton installation le permet</li><li>Lecture anticipée en mémoire, contre les coupures</li></ul></div>
+<div><h3>Reprise et confort</h3><ul><li>Chaque film reprend où tu l'as laissé</li><li>Position enregistrée toutes les 15 secondes</li><li>Glisser-déposer et « Ouvrir avec »</li><li>Une seule fenêtre, même en ouvrant un autre film</li><li>Pas de mise en veille pendant la lecture</li></ul></div>
+<div><h3>Audio et sous-titres</h3><ul><li>Choix de la langue audio et des sous-titres</li><li>Ajout d'un fichier de sous-titres externe</li><li>Français choisi en premier quand il existe</li><li>Volume jusqu'à 130 %</li></ul></div>
+<div><h3>Image</h3><ul><li>Luminosité, contraste, couleur, gamma, teinte, chaleur</li><li>Contraste dynamique, adapté à chaque scène</li><li>Quatre modes : Normal, Dynamique, Cinéma, Nuit</li><li>Format d'origine, zoom ou image étirée</li><li>Décodage par la carte graphique ou le processeur</li></ul></div>
+<div><h3>Partage Wi-Fi</h3><ul><li>Accès par QR code, ou adresse et code à 6 chiffres</li><li>Liste de films avec recherche</li><li>Lecture dans VLC ou une autre appli du téléphone</li><li>Tes films ne passent pas par Internet</li></ul></div>
+<div><h3>Télécommande</h3><ul><li>Pause, avance, retour et position dans le film</li><li>Volume, son coupé, plein écran</li><li>Langue audio et sous-titres</li><li>Lancement d'un film sur le PC depuis le téléphone</li></ul></div>
+</div></div></section>
+
+<section class="band k" id="telephone"><div class="in two"><div><h2>Du PC au téléphone en un scan</h2><ol><li>Connecte le téléphone et le PC au même réseau.</li><li>Dans le lecteur, clique sur le bouton Wi-Fi.</li><li>Scanne le QR code avec l'appareil photo.</li><li>Choisis un film, ou ouvre la télécommande.</li></ol></div>
+<div><h3>Fermé par défaut</h3><p>Le partage ne démarre que si tu le demandes, et s'arrête avec le lecteur. Seules les vidéos du dossier choisi sont visibles, et personne ne peut les modifier ni les supprimer.</p><h3 style="margin-top:26px">À utiliser chez toi</h3><p>La connexion n'est pas chiffrée : évite les Wi-Fi publics. Toute personne qui a le QR code peut voir la liste et contrôler le lecteur.</p><p>Pour lire un film sur Android, installe VLC sur le téléphone.</p></div></div></section>
+
+<section class="band"><div class="in"><h2>16 langues, sur le PC et le téléphone</h2><p class="lang">Français, English, Español, Português, Italiano, Deutsch, Nederlands, Polski, Türkçe, Русский, Українська, <span lang="ar" dir="rtl">العربية</span>, हिन्दी, 中文, 日本語, 한국어</p></div></section>
+
+<section class="band o"><div class="in"><h2>Au clavier</h2><dl class="keys">
+<div><dt>Espace</dt><dd>Lecture ou pause</dd></div><div><dt>&larr; &rarr;</dt><dd>10 secondes</dd></div><div><dt>Ctrl &larr; &rarr;</dt><dd>1 minute</dd></div><div><dt>&uarr; &darr;</dt><dd>Volume</dd></div>
+<div><dt>F</dt><dd>Plein écran</dd></div><div><dt>M</dt><dd>Couper le son</dd></div><div><dt>A</dt><dd>Format d'image</dd></div><div><dt>C</dt><dd>Réglages d'image</dd></div>
+<div><dt>P</dt><dd>Partage Wi-Fi</dd></div><div><dt>I</dt><dd>Infos techniques</dd></div><div><dt>Ctrl O</dt><dd>Ouvrir un film</dd></div><div><dt>Échap</dt><dd>Quitter le plein écran</dd></div></dl></div></section>
+
+<section class="band" id="installer"><div class="in"><h2>Installer</h2><div class="two"><div><ol><li>Télécharge et ouvre l'installateur.</li><li>Si Windows affiche « Windows a protégé votre ordinateur », clique sur « Informations complémentaires », puis « Exécuter quand même ».</li><li>Clique sur « Installer ».</li></ol><p style="margin-top:24px"><a class="btn" style="background:var(--o);color:#1c1c20" href="https://github.com/Naiker03/lecteur-film/releases/latest/download/Installer-LecteurFilm.exe">Télécharger pour Windows</a></p></div>
+<div><h3>Pourquoi cet avertissement ?</h3><p>Le programme n'est pas signé avec un certificat payant. Tu peux vérifier que ton fichier est bien l'original avec son empreinte SHA-256 :</p><p><code>19cb6e8d46842b5026fa6f4afdba3f26e7735fb848bb8a71af2d4f76cd6bf334</code></p><h3 style="margin-top:26px">Bon à savoir</h3><p>La carte graphique décode les films. Si l'image se fige, coupe « Décodage par la carte graphique » dans les réglages d'image. L'application est jeune et n'a été testée que sur un seul PC pour l'instant.</p><p>Pour la désinstaller : Paramètres, Applications, Applications installées.</p></div></div></div></section>
+
+<footer class="band k" style="padding-block:36px"><div class="in"><p>Lecteur Film utilise <a href="https://mpv.io">mpv</a>, un logiciel libre sous licence GPL (<a href="https://github.com/mpv-player/mpv">code source de mpv</a>, <a href="https://github.com/shinchiro/mpv-winbuild-cmake/releases/tag/20261210">version utilisée</a>).</p><p>Lecteur Film est aussi un logiciel libre, sous <a href="https://github.com/Naiker03/lecteur-film/blob/main/LICENSE">licence GPL 3</a> (<a href="https://github.com/Naiker03/lecteur-film">code source</a>). Projet indépendant, sans lien avec VLC ni VideoLAN.</p></div></footer>
+<script>{
+const f=['none','saturate(1.35) contrast(1.18)','sepia(.22) contrast(.98)','brightness(1.28) contrast(.95)'],b=[0,1,2,3].map(i=>document.getElementById('m'+i));
+b.forEach((e,i)=>e.onclick=()=>{document.getElementById('scene').style.filter=f[i];b.forEach(x=>x.setAttribute('aria-pressed',x===e))});
+}</script></body></html>
