@@ -8,9 +8,9 @@ Un lecteur vidéo léger pour Windows 10 et 11 (64 bits), basé sur [mpv](https:
 
 Rien à installer : le compilateur C# est fourni avec Windows.
 
-1. Télécharge `mpv-dev-x86_64-20261210-git-afd386480c.7z` depuis [cette version de mpv-winbuild-cmake](https://github.com/shinchiro/mpv-winbuild-cmake/releases/tag/20261210).
-2. Place `libmpv-2.dll` à la racine du dépôt.
-3. Lance `source\compiler.bat`. `LecteurFilm.exe` et `Installer-LecteurFilm.exe` sont créés à la racine.
+1. Téléchargez `mpv-dev-x86_64-20261210-git-afd386480c.7z` depuis [cette version de mpv-winbuild-cmake](https://github.com/shinchiro/mpv-winbuild-cmake/releases/tag/20261210).
+2. Placez `libmpv-2.dll` à la racine du dépôt.
+3. Lancez `source\compiler.bat`. `LecteurFilm.exe` et `Installer-LecteurFilm.exe` sont créés à la racine.
 
 ## Traductions
 

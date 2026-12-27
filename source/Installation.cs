@@ -10,7 +10,7 @@ using Microsoft.Win32;
 static class Installation
 {
     public static readonly string[] Extensions = { ".mkv", ".mp4", ".avi", ".mov", ".m4v", ".ts", ".m2ts", ".webm", ".wmv", ".mpg", ".mpeg", ".flv" };
-    public const string Version = "1.6.2";
+    public const string Version = "1.6.3";
     const string ProgId = "LecteurFilm.Video", AppName = "Lecteur Film", ExeName = "LecteurFilm.exe", DllName = "libmpv-2.dll", LicenceName = "LICENCE.txt";
     const string UninstallKey = @"Software\Microsoft\Windows\CurrentVersion\Uninstall\LecteurFilm";
     const string AppPathKey = @"Software\Microsoft\Windows\CurrentVersion\App Paths\" + ExeName;
@@ -42,7 +42,7 @@ static class Installation
         Set(classes + @"Applications\" + ExeName + @"\DefaultIcon", "", icon);
         Set(classes + @"Applications\" + ExeName + @"\shell\open\command", "", command);
         Set(caps, "ApplicationName", AppName);
-        Set(caps, "ApplicationDescription", "Petit lecteur de films avec partage Wi-Fi");
+        Set(caps, "ApplicationDescription", "Lecteur vidéo avec partage Wi-Fi");
         Set(caps, "ApplicationIcon", icon);
         foreach (string ext in Extensions)
         {

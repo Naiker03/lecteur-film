@@ -111,7 +111,7 @@ Plein écran
 Quitter le plein écran
 Langue
 Automatique
-Glisse un film ici\nou clique pour en choisir un
+Glissez un film ici\nou cliquez pour en choisir un
 Impossible de lire ce fichier :
 Erreur du moteur vidéo :
 Choisir un film
@@ -128,11 +128,11 @@ Aucun réseau local trouvé.
 Partage impossible :
 Partage Wi-Fi
 Dossier de films à partager
-Scanne le QR code avec ton téléphone, connecté au même réseau.
-Ou ouvre cette adresse dans son navigateur :
-puis entre le code :
+Scannez le QR code avec votre téléphone, connecté au même réseau.
+Ou ouvrez cette adresse dans son navigateur :
+puis entrez le code :
 Dossier :
-Le partage continue si tu fermes cette fenêtre. Il s'arrête avec le lecteur.
+Le partage continue si vous fermez cette fenêtre. Il s'arrête avec le lecteur.
 Arrêter le partage
 Changer de dossier...
 Fermer
@@ -156,31 +156,31 @@ Lire sur le PC
 Lien direct
 Aucun film dans ce dossier.
 Film introuvable.
-Entre le code affiché sur le PC.
+Entrez le code affiché sur le PC.
 Ouvrir
 Code incorrect.
-Trop d'essais : attends une minute.
-Lien expiré : entre le nouveau code.
+Trop d'essais : veuillez patienter une minute.
+Lien expiré : entrez le nouveau code.
 Connexion...
-Partage redémarré : rescanne le QR code.
+Partage redémarré : scannez de nouveau le QR code.
 PC injoignable (partage arrêté ?)
-Aucun film ouvert : choisis-en un dans la liste.
+Aucun film ouvert : choisissez-en un dans la liste.
 Position
 Aucun
 min
 s
 Go
 Installer Lecteur Film
-Lecteur Film sera installé pour ton compte Windows, sans droits administrateur.
+Lecteur Film sera installé pour votre compte Windows, sans droits administrateur.
 Créer un raccourci sur le bureau
 Installer
 Installation en cours...
-Ferme d'abord le lecteur, puis réessaie.
+Fermez d'abord le lecteur, puis réessayez.
 Échec :
 Réessayer
-C'est installé !\n\nPour ouvrir tes films directement avec ce lecteur, clique ci-dessous puis définis-le par défaut.
+Installation terminée.\n\nPour ouvrir vos films directement avec ce lecteur, cliquez ci-dessous puis définissez-le par défaut.
 Choisir par défaut...
-Désinstaller Lecteur Film ?\n\nTes films ne seront pas touchés.
+Désinstaller Lecteur Film ?\n\nVos films ne seront pas modifiés.
 Lecteur Film est désinstallé.
 Décodage par la carte graphique
 Langue préférée
@@ -275,9 +275,9 @@ Installing...
 Close the player first, then try again.
 Failed:
 Try again
-Installation complete!\n\nTo open your movies directly with this player, click below, then set it as default.
+Installation complete.\n\nTo open your movies directly with this player, click below, then set it as default.
 Set as default...
-Uninstall Lecteur Film?\n\nYour movies won't be touched.
+Uninstall Lecteur Film?\n\nYour movies will not be affected.
 Lecteur Film has been uninstalled.
 Decode with the graphics card
 Preferred language
@@ -305,7 +305,7 @@ Pantalla completa
 Salir de pantalla completa
 Idioma
 Automático
-Arrastra una película aquí\no haz clic para elegir una
+Arrastre una película aquí\no haga clic para elegir una
 No se puede reproducir este archivo:
 Error del motor de vídeo:
 Elegir una película
@@ -322,11 +322,11 @@ No se ha encontrado ninguna red local.
 No se puede compartir:
 Compartir por Wi-Fi
 Carpeta de películas para compartir
-Escanea el código QR con tu teléfono, conectado a la misma red.
-O abre esta dirección en su navegador:
-y escribe el código:
+Escanee el código QR con su teléfono, conectado a la misma red.
+O abra esta dirección en el navegador del teléfono:
+y escriba el código:
 Carpeta:
-Se sigue compartiendo aunque cierres esta ventana. Se detiene al cerrar el reproductor.
+Se sigue compartiendo aunque cierre esta ventana. Se detiene al cerrar el reproductor.
 Dejar de compartir
 Cambiar de carpeta...
 Cerrar
@@ -350,31 +350,31 @@ Ver en el PC
 Enlace directo
 No hay películas en esta carpeta.
 Película no encontrada.
-Escribe el código que aparece en el PC.
+Escriba el código que aparece en el PC.
 Abrir
 Código incorrecto.
-Demasiados intentos: espera un minuto.
-Enlace caducado: escribe el nuevo código.
+Demasiados intentos: espere un minuto.
+Enlace caducado: escriba el nuevo código.
 Conectando...
-Se ha reiniciado: vuelve a escanear el código QR.
+Se ha reiniciado: vuelva a escanear el código QR.
 PC no disponible (¿ya no se comparte?)
-Ninguna película abierta: elige una de la lista.
+Ninguna película abierta: elija una de la lista.
 Posición
 Ninguno
 min
 s
 GB
 Instalar Lecteur Film
-Lecteur Film se instalará para tu cuenta de Windows, sin permisos de administrador.
+Lecteur Film se instalará para su cuenta de Windows, sin permisos de administrador.
 Crear un acceso directo en el escritorio
 Instalar
 Instalando...
-Cierra primero el reproductor y vuelve a intentarlo.
+Cierre primero el reproductor y vuelva a intentarlo.
 Error:
 Reintentar
-¡Instalado!\n\nPara abrir tus películas directamente con este reproductor, haz clic abajo y establécelo como predeterminado.
+Instalación completada.\n\nPara abrir sus películas directamente con este reproductor, haga clic abajo y establézcalo como predeterminado.
 Predeterminado...
-¿Desinstalar Lecteur Film?\n\nTus películas no se tocarán.
+¿Desinstalar Lecteur Film?\n\nSus películas no se modificarán.
 Lecteur Film se ha desinstalado.
 Decodificar con la tarjeta gráfica
 Idioma preferido
@@ -469,7 +469,7 @@ A instalar...
 Feche primeiro o leitor e tente novamente.
 Falhou:
 Tentar novamente
-Instalação concluída!\n\nPara abrir os filmes diretamente com este leitor, clique abaixo e defina-o como predefinido.
+Instalação concluída.\n\nPara abrir os filmes diretamente com este leitor, clique abaixo e defina-o como predefinido.
 Predefinir...
 Desinstalar o Lecteur Film?\n\nOs seus filmes não serão alterados.
 O Lecteur Film foi desinstalado.
@@ -499,7 +499,7 @@ Schermo intero
 Esci da schermo intero
 Lingua
 Automatica
-Trascina qui un film\no fai clic per sceglierne uno
+Trascinare qui un film\no fare clic per sceglierne uno
 Impossibile riprodurre questo file:
 Errore del motore video:
 Scegli un film
@@ -516,11 +516,11 @@ Nessuna rete locale trovata.
 Condivisione impossibile:
 Condivisione Wi-Fi
 Cartella di film da condividere
-Scansiona il codice QR con il telefono, connesso alla stessa rete.
-Oppure apri questo indirizzo nel suo browser:
-poi inserisci il codice:
+Scansionare il codice QR con il telefono, connesso alla stessa rete.
+Oppure aprire questo indirizzo nel browser del telefono:
+poi inserire il codice:
 Cartella:
-La condivisione continua se chiudi questa finestra. Si interrompe con il lettore.
+La condivisione continua anche se si chiude questa finestra. Si interrompe con il lettore.
 Interrompi condivisione
 Cambia cartella...
 Chiudi
@@ -544,31 +544,31 @@ Guarda sul PC
 Link diretto
 Nessun film in questa cartella.
 Film non trovato.
-Inserisci il codice mostrato sul PC.
+Inserire il codice mostrato sul PC.
 Apri
 Codice errato.
-Troppi tentativi: attendi un minuto.
-Link scaduto: inserisci il nuovo codice.
+Troppi tentativi: attendere un minuto.
+Link scaduto: inserire il nuovo codice.
 Connessione...
-Condivisione riavviata: scansiona di nuovo il codice QR.
+Condivisione riavviata: scansionare di nuovo il codice QR.
 PC non raggiungibile (condivisione interrotta?)
-Nessun film aperto: scegline uno dall'elenco.
+Nessun film aperto: sceglierne uno dall'elenco.
 Posizione
 Nessuno
 min
 s
 GB
 Installa Lecteur Film
-Lecteur Film verrà installato per il tuo account Windows, senza diritti di amministratore.
+Lecteur Film verrà installato per l'account Windows corrente, senza diritti di amministratore.
 Crea un collegamento sul desktop
 Installa
 Installazione in corso...
-Chiudi prima il lettore, poi riprova.
+Chiudere prima il lettore, poi riprovare.
 Errore:
 Riprova
-Installazione completata!\n\nPer aprire i film direttamente con questo lettore, fai clic qui sotto e impostalo come predefinito.
+Installazione completata.\n\nPer aprire i film direttamente con questo lettore, fare clic qui sotto e impostarlo come predefinito.
 Imposta predefinito...
-Disinstallare Lecteur Film?\n\nI tuoi film non verranno toccati.
+Disinstallare Lecteur Film?\n\nI film non verranno modificati.
 Lecteur Film è stato disinstallato.
 Decodifica con la scheda grafica
 Lingua preferita
@@ -613,11 +613,11 @@ Kein lokales Netzwerk gefunden.
 Freigabe nicht möglich:
 WLAN-Freigabe
 Freizugebender Filmordner
-Scanne den QR-Code mit deinem Handy, das mit demselben Netzwerk verbunden ist.
-Oder öffne diese Adresse in seinem Browser:
-und gib dann den Code ein:
+Scannen Sie den QR-Code mit Ihrem Handy, das mit demselben Netzwerk verbunden ist.
+Oder öffnen Sie diese Adresse im Browser des Handys:
+und geben Sie dann den Code ein:
 Ordner:
-Die Freigabe läuft weiter, wenn du dieses Fenster schließt. Sie endet mit dem Player.
+Die Freigabe läuft weiter, wenn Sie dieses Fenster schließen. Sie endet mit dem Player.
 Freigabe beenden
 Ordner wechseln...
 Schließen
@@ -641,31 +641,31 @@ Am PC ansehen
 Direktlink
 Keine Filme in diesem Ordner.
 Film nicht gefunden.
-Gib den Code ein, der am PC angezeigt wird.
+Geben Sie den Code ein, der am PC angezeigt wird.
 Öffnen
 Falscher Code.
-Zu viele Versuche: Warte eine Minute.
-Link abgelaufen: Gib den neuen Code ein.
+Zu viele Versuche: Bitte warten Sie eine Minute.
+Link abgelaufen: Geben Sie den neuen Code ein.
 Verbinden...
-Freigabe neu gestartet: Scanne den QR-Code erneut.
+Freigabe neu gestartet: Scannen Sie den QR-Code erneut.
 PC nicht erreichbar (Freigabe beendet?)
-Kein Film geöffnet: Wähle einen aus der Liste.
+Kein Film geöffnet: Wählen Sie einen aus der Liste.
 Position
 Keine
 Min.
 s
 GB
 Lecteur Film installieren
-Lecteur Film wird für dein Windows-Konto installiert, ohne Administratorrechte.
+Lecteur Film wird für Ihr Windows-Konto installiert, ohne Administratorrechte.
 Desktop-Verknüpfung erstellen
 Installieren
 Wird installiert...
-Schließe zuerst den Player und versuche es dann erneut.
+Schließen Sie zuerst den Player und versuchen Sie es dann erneut.
 Fehlgeschlagen:
 Erneut versuchen
-Installation abgeschlossen!\n\nUm Filme direkt mit diesem Player zu öffnen, klicke unten und lege ihn als Standard fest.
+Installation abgeschlossen.\n\nUm Filme direkt mit diesem Player zu öffnen, klicken Sie unten und legen Sie ihn als Standard fest.
 Als Standard festlegen...
-Lecteur Film deinstallieren?\n\nDeine Filme bleiben unverändert.
+Lecteur Film deinstallieren?\n\nIhre Filme bleiben unverändert.
 Lecteur Film wurde deinstalliert.
 Dekodierung mit der Grafikkarte
 Bevorzugte Sprache
@@ -710,11 +710,11 @@ Geen lokaal netwerk gevonden.
 Delen is niet mogelijk:
 Delen via wifi
 Filmmap om te delen
-Scan de QR-code met je telefoon, verbonden met hetzelfde netwerk.
-Of open dit adres in de browser ervan:
+Scan de QR-code met uw telefoon, verbonden met hetzelfde netwerk.
+Of open dit adres in de browser van de telefoon:
 en voer de code in:
 Map:
-Het delen gaat door als je dit venster sluit. Het stopt samen met de speler.
+Het delen gaat door als u dit venster sluit. Het stopt samen met de speler.
 Stoppen met delen
 Andere map...
 Sluiten
@@ -753,16 +753,16 @@ min
 s
 GB
 Lecteur Film installeren
-Lecteur Film wordt geïnstalleerd voor je Windows-account, zonder beheerdersrechten.
+Lecteur Film wordt geïnstalleerd voor uw Windows-account, zonder beheerdersrechten.
 Snelkoppeling op het bureaublad maken
 Installeren
 Bezig met installeren...
 Sluit eerst de speler en probeer het opnieuw.
 Mislukt:
 Opnieuw proberen
-Installatie voltooid!\n\nKlik hieronder en stel deze speler in als standaard om je films er direct mee te openen.
+Installatie voltooid.\n\nKlik hieronder en stel deze speler in als standaard om uw films er direct mee te openen.
 Als standaard instellen...
-Lecteur Film verwijderen?\n\nJe films blijven ongewijzigd.
+Lecteur Film verwijderen?\n\nUw films blijven ongewijzigd.
 Lecteur Film is verwijderd.
 Decoderen met de grafische kaart
 Voorkeurstaal
@@ -850,16 +850,16 @@ min
 s
 GB
 Zainstaluj Lecteur Film
-Lecteur Film zostanie zainstalowany dla Twojego konta Windows, bez uprawnień administratora.
+Lecteur Film zostanie zainstalowany dla bieżącego konta Windows, bez uprawnień administratora.
 Utwórz skrót na pulpicie
 Zainstaluj
 Instalowanie...
 Najpierw zamknij odtwarzacz, a potem spróbuj ponownie.
 Niepowodzenie:
 Spróbuj ponownie
-Zainstalowano!\n\nAby otwierać filmy bezpośrednio w tym odtwarzaczu, kliknij poniżej i ustaw go jako domyślny.
+Instalacja zakończona.\n\nAby otwierać filmy bezpośrednio w tym odtwarzaczu, należy kliknąć poniżej i ustawić go jako domyślny.
 Ustaw jako domyślny...
-Odinstalować Lecteur Film?\n\nTwoje filmy pozostaną nienaruszone.
+Odinstalować Lecteur Film?\n\nFilmy pozostaną nienaruszone.
 Lecteur Film został odinstalowany.
 Dekodowanie kartą graficzną
 Preferowany język
@@ -887,7 +887,7 @@ Tam ekran
 Tam ekrandan çık
 Dil
 Otomatik
-Bir filmi buraya sürükle\nveya seçmek için tıkla
+Bir filmi buraya sürükleyin\nveya seçmek için tıklayın
 Bu dosya oynatılamıyor:
 Video motoru hatası:
 Film seç
@@ -904,11 +904,11 @@ Yerel ağ bulunamadı.
 Paylaşılamıyor:
 Wi-Fi paylaşımı
 Paylaşılacak film klasörü
-QR kodunu aynı ağa bağlı telefonunla tara.
-Veya bu adresi telefonun tarayıcısında aç:
-ve kodu gir:
+QR kodunu aynı ağa bağlı telefonunuzla tarayın.
+Veya bu adresi telefonun tarayıcısında açın:
+ve kodu girin:
 Klasör:
-Bu pencereyi kapatsan da paylaşım sürer. Oynatıcı kapanınca durur.
+Bu pencereyi kapatsanız da paylaşım sürer. Oynatıcı kapanınca durur.
 Paylaşımı durdur
 Klasörü değiştir...
 Kapat
@@ -932,31 +932,31 @@ PC'de oynat
 Doğrudan bağlantı
 Bu klasörde film yok.
 Film bulunamadı.
-PC'de görünen kodu gir.
+PC'de görünen kodu girin.
 Aç
 Kod yanlış.
-Çok fazla deneme: bir dakika bekle.
-Bağlantının süresi doldu: yeni kodu gir.
+Çok fazla deneme: lütfen bir dakika bekleyin.
+Bağlantının süresi doldu: yeni kodu girin.
 Bağlanıyor...
-Paylaşım yeniden başladı: QR kodunu tekrar tara.
+Paylaşım yeniden başladı: QR kodunu tekrar tarayın.
 PC'ye ulaşılamıyor (paylaşım durduruldu mu?)
-Açık film yok: listeden bir film seç.
+Açık film yok: listeden bir film seçin.
 Konum
 Yok
 dk
 sn
 GB
 Lecteur Film'i yükle
-Lecteur Film, yönetici izni olmadan Windows hesabın için yüklenecek.
+Lecteur Film, yönetici izni olmadan Windows hesabınız için yüklenecek.
 Masaüstü kısayolu oluştur
 Yükle
 Yükleniyor...
-Önce oynatıcıyı kapat, sonra tekrar dene.
+Önce oynatıcıyı kapatın, sonra tekrar deneyin.
 Başarısız:
 Tekrar dene
-Yüklendi!\n\nFilmlerini doğrudan bu oynatıcıyla açmak için aşağıya tıkla ve varsayılan yap.
+Yükleme tamamlandı.\n\nFilmlerinizi doğrudan bu oynatıcıyla açmak için aşağıya tıklayın ve varsayılan yapın.
 Varsayılan yap...
-Lecteur Film kaldırılsın mı?\n\nFilmlerine dokunulmayacak.
+Lecteur Film kaldırılsın mı?\n\nFilmleriniz değiştirilmeyecek.
 Lecteur Film kaldırıldı.
 Ekran kartıyla kod çözme
 Tercih edilen dil
@@ -1051,7 +1051,7 @@ Lecteur Film будет установлен для вашей учётной з
 Сначала закройте плеер, затем повторите попытку.
 Ошибка:
 Повторить
-Установлено!\n\nЧтобы открывать фильмы сразу в этом плеере, нажмите ниже и назначьте его по умолчанию.
+Установка завершена.\n\nЧтобы открывать фильмы сразу в этом плеере, нажмите ниже и назначьте его по умолчанию.
 По умолчанию...
 Удалить Lecteur Film?\n\nВаши фильмы не будут затронуты.
 Lecteur Film удалён.
@@ -1148,7 +1148,7 @@ Lecteur Film буде встановлено для вашого обліков�
 Спочатку закрийте програвач, а потім спробуйте ще раз.
 Помилка:
 Спробувати ще раз
-Встановлено!\n\nЩоб відкривати фільми одразу в цьому програвачі, натисніть нижче й зробіть його типовим.
+Встановлення завершено.\n\nЩоб відкривати фільми одразу в цьому програвачі, натисніть нижче й зробіть його типовим.
 Зробити типовим...
 Видалити Lecteur Film?\n\nВаші фільми залишаться недоторканими.
 Lecteur Film видалено.
@@ -1245,7 +1245,7 @@ Lecteur Film видалено.
 أغلق المشغّل أولًا ثم أعد المحاولة.
 فشل:
 إعادة المحاولة
-اكتمل التثبيت!\n\nلفتح أفلامك مباشرة بهذا المشغّل، انقر أدناه ثم عيّنه كتطبيق افتراضي.
+اكتمل التثبيت.\n\nلفتح أفلامك مباشرة بهذا المشغّل، انقر أدناه ثم عيّنه كتطبيق افتراضي.
 تعيين كافتراضي...
 هل تريد إزالة Lecteur Film؟\n\nلن يتم المساس بأفلامك.
 تمت إزالة Lecteur Film.
@@ -1342,9 +1342,9 @@ Lecteur Film आपके Windows खाते के लिए, एडमिन
 पहले प्लेयर बंद करें, फिर दोबारा कोशिश करें।
 विफल:
 दोबारा कोशिश करें
-इंस्टॉल हो गया!\n\nअपनी फ़िल्में सीधे इस प्लेयर में खोलने के लिए नीचे क्लिक करें और इसे डिफ़ॉल्ट बनाएँ।
+इंस्टॉलेशन पूरा हुआ।\n\nअपनी फ़िल्में सीधे इस प्लेयर में खोलने के लिए नीचे क्लिक करें और इसे डिफ़ॉल्ट बनाएँ।
 डिफ़ॉल्ट बनाएँ...
-Lecteur Film अनइंस्टॉल करें?\n\nआपकी फ़िल्मों को कुछ नहीं होगा।
+Lecteur Film अनइंस्टॉल करें?\n\nआपकी फ़िल्मों में कोई बदलाव नहीं होगा।
 Lecteur Film अनइंस्टॉल हो गया।
 ग्राफ़िक्स कार्ड से डिकोड करें
 पसंदीदा भाषा
@@ -1432,16 +1432,16 @@ Wi-Fi 共享
 秒
 GB
 安装 Lecteur Film
-Lecteur Film 将安装到你的 Windows 帐户，无需管理员权限。
+Lecteur Film 将安装到您的 Windows 帐户，无需管理员权限。
 创建桌面快捷方式
 安装
 正在安装...
 请先关闭播放器，然后重试。
 失败：
 重试
-安装完成！\n\n要直接用此播放器打开电影，请点击下方按钮并将其设为默认。
+安装完成。\n\n要直接用此播放器打开电影，请点击下方按钮并将其设为默认。
 设为默认...
-要卸载 Lecteur Film 吗？\n\n你的电影不会受到影响。
+要卸载 Lecteur Film 吗？\n\n您的电影不会受到影响。
 Lecteur Film 已卸载。
 使用显卡解码
 首选语言
@@ -1536,7 +1536,7 @@ Lecteur Film を、管理者権限なしでお使いの Windows アカウント�
 先にプレーヤーを閉じてから、もう一度お試しください。
 失敗:
 再試行
-インストールが完了しました！\n\n映画を直接このプレーヤーで開くには、下をクリックして既定に設定してください。
+インストールが完了しました。\n\n映画を直接このプレーヤーで開くには、下をクリックして既定に設定してください。
 既定に設定...
 Lecteur Film をアンインストールしますか？\n\n映画ファイルには影響しません。
 Lecteur Film をアンインストールしました。
@@ -1633,9 +1633,9 @@ Lecteur Film이 관리자 권한 없이 사용자의 Windows 계정에 설치됩
 먼저 플레이어를 닫은 후 다시 시도하세요.
 실패:
 다시 시도
-설치되었습니다!\n\n영화를 이 플레이어로 바로 열려면 아래를 클릭하고 기본 앱으로 설정하세요.
+설치가 완료되었습니다.\n\n영화를 이 플레이어로 바로 열려면 아래를 클릭하고 기본 앱으로 설정하세요.
 기본값으로 설정...
-Lecteur Film을 제거할까요?\n\n영화 파일은 그대로 유지됩니다.
+Lecteur Film을 제거하시겠습니까?\n\n영화 파일은 그대로 유지됩니다.
 Lecteur Film이 제거되었습니다.
 그래픽 카드로 디코딩
 선호 언어
