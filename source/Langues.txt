@@ -86,6 +86,7 @@ setdefault
 unask
 undone
 gpu
+pref
 [fr=Français]
 Lecture / pause
 Reculer de 10 s
@@ -174,6 +175,7 @@ Choisir par défaut...
 Désinstaller Lecteur Film ?\n\nTes films ne seront pas touchés.
 Lecteur Film est désinstallé.
 Décodage par la carte graphique
+Langue préférée
 [en=English]
 Play / pause
 Back 10 s
@@ -262,6 +264,7 @@ Set as default...
 Uninstall Lecteur Film?\n\nYour movies won't be touched.
 Lecteur Film has been uninstalled.
 Decode with the graphics card
+Preferred language
 [es=Español]
 Reproducir / pausa
 Retroceder 10 s
@@ -350,6 +353,7 @@ Predeterminado...
 ¿Desinstalar Lecteur Film?\n\nTus películas no se tocarán.
 Lecteur Film se ha desinstalado.
 Decodificar con la tarjeta gráfica
+Idioma preferido
 [pt=Português]
 Reproduzir / pausar
 Recuar 10 s
@@ -438,6 +442,7 @@ Predefinir...
 Desinstalar o Lecteur Film?\n\nOs seus filmes não serão alterados.
 O Lecteur Film foi desinstalado.
 Descodificar com a placa gráfica
+Idioma preferido
 [it=Italiano]
 Riproduci / pausa
 Indietro di 10 s
@@ -526,6 +531,7 @@ Imposta predefinito...
 Disinstallare Lecteur Film?\n\nI tuoi film non verranno toccati.
 Lecteur Film è stato disinstallato.
 Decodifica con la scheda grafica
+Lingua preferita
 [de=Deutsch]
 Wiedergabe / Pause
 10 s zurück
@@ -614,6 +620,7 @@ Als Standard festlegen...
 Lecteur Film deinstallieren?\n\nDeine Filme bleiben unverändert.
 Lecteur Film wurde deinstalliert.
 Dekodierung mit der Grafikkarte
+Bevorzugte Sprache
 [nl=Nederlands]
 Afspelen / pauzeren
 10 s terug
@@ -702,6 +709,7 @@ Als standaard instellen...
 Lecteur Film verwijderen?\n\nJe films blijven ongewijzigd.
 Lecteur Film is verwijderd.
 Decoderen met de grafische kaart
+Voorkeurstaal
 [pl=Polski]
 Odtwarzaj / pauza
 Cofnij o 10 s
@@ -790,6 +798,7 @@ Ustaw jako domyślny...
 Odinstalować Lecteur Film?\n\nTwoje filmy pozostaną nienaruszone.
 Lecteur Film został odinstalowany.
 Dekodowanie kartą graficzną
+Preferowany język
 [tr=Türkçe]
 Oynat / duraklat
 10 sn geri
@@ -878,6 +887,7 @@ Varsayılan yap...
 Lecteur Film kaldırılsın mı?\n\nFilmlerine dokunulmayacak.
 Lecteur Film kaldırıldı.
 Ekran kartıyla kod çözme
+Tercih edilen dil
 [ru=Русский]
 Воспроизведение / пауза
 Назад на 10 с
@@ -966,6 +976,7 @@ Lecteur Film будет установлен для вашей учётной з
 Удалить Lecteur Film?\n\nВаши фильмы не будут затронуты.
 Lecteur Film удалён.
 Декодирование видеокартой
+Предпочитаемый язык
 [uk=Українська]
 Відтворення / пауза
 Назад на 10 с
@@ -1054,6 +1065,7 @@ Lecteur Film буде встановлено для вашого обліков�
 Видалити Lecteur Film?\n\nВаші фільми залишаться недоторканими.
 Lecteur Film видалено.
 Декодування відеокартою
+Бажана мова
 [ar=العربية]
 تشغيل / إيقاف مؤقت
 رجوع 10 ثوانٍ
@@ -1142,6 +1154,7 @@ Lecteur Film видалено.
 هل تريد إزالة Lecteur Film؟\n\nلن يتم المساس بأفلامك.
 تمت إزالة Lecteur Film.
 فك الترميز ببطاقة الرسومات
+اللغة المفضلة
 [hi=हिन्दी]
 चलाएँ / रोकें
 10 से. पीछे
@@ -1230,6 +1243,7 @@ Lecteur Film आपके Windows खाते के लिए, एडमिन
 Lecteur Film अनइंस्टॉल करें?\n\nआपकी फ़िल्मों को कुछ नहीं होगा।
 Lecteur Film अनइंस्टॉल हो गया।
 ग्राफ़िक्स कार्ड से डिकोड करें
+पसंदीदा भाषा
 [zh=中文]
 播放 / 暂停
 后退 10 秒
@@ -1318,6 +1332,7 @@ Lecteur Film 将安装到你的 Windows 帐户，无需管理员权限。
 要卸载 Lecteur Film 吗？\n\n你的电影不会受到影响。
 Lecteur Film 已卸载。
 使用显卡解码
+首选语言
 [ja=日本語]
 再生 / 一時停止
 10 秒戻る
@@ -1406,6 +1421,7 @@ Lecteur Film を、管理者権限なしでお使いの Windows アカウント�
 Lecteur Film をアンインストールしますか？\n\n映画ファイルには影響しません。
 Lecteur Film をアンインストールしました。
 グラフィックカードでデコード
+優先する言語
 [ko=한국어]
 재생 / 일시정지
 10초 뒤로
@@ -1494,3 +1510,4 @@ Lecteur Film이 관리자 권한 없이 사용자의 Windows 계정에 설치됩
 Lecteur Film을 제거할까요?\n\n영화 파일은 그대로 유지됩니다.
 Lecteur Film이 제거되었습니다.
 그래픽 카드로 디코딩
+선호 언어

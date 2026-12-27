@@ -333,7 +333,7 @@ class MainForm : Form
             string code = c;
             ToolStripMenuItem item = new ToolStripMenuItem(code == "" ? L.T("langauto") : L.Names[code]);
             item.Checked = L.Choice == code;
-            item.Click += delegate { L.Choose(code); UpdateTexts(); };
+            item.Click += delegate { L.Choose(code); UpdateTexts(); if (languages.Audio == "" || languages.Subs == "") ApplyLanguages(); };
             menu.Items.Add(item);
         }
         menu.Show(btnLang, new Point(0, 0), ToolStripDropDownDirection.AboveRight);
@@ -464,9 +464,11 @@ class MainForm : Form
             o["volume"] = Num(vol);
             o["keepaspect"] = format == 2 ? "no" : "yes";
             o["panscan"] = format == 1 ? "1" : "0";
-            o["alang"] = "fr,fre,fra";
-            o["slang"] = "fr,fre,fra";
-            o["subs-with-matching-audio"] = "forced"; // audio francais : seulement les sous-titres forces
+            languages = new TrackLanguages(DataDir);
+            o["alang"] = languages.AudioList;
+            o["slang"] = languages.SubsList;
+            o["sid"] = languages.SubsTrack;
+            o["subs-with-matching-audio"] = "forced"; // audio deja dans la bonne langue : seulement les sous-titres forces
             o["sub-auto"] = "fuzzy";
             o["watch-later-dir"] = Path.Combine(DataDir, "positions");
             o["watch-later-options"] = "start,aid,sid";
@@ -548,6 +550,7 @@ class MainForm : Form
     {
         if (player == null || closing) return;
         SavePosition();
+        languages.Apply(player); // oublie les pistes choisies a la main pour le film precedent
         current = Path.GetFullPath(file);
         player.Command("loadfile", current);
         player.Command("set", "pause", "no");
@@ -588,14 +591,22 @@ class MainForm : Form
         player.Command("show-text", L.T("volume") + (L.Current == "fr" ? " : " : ": ") + Num(vol) + " %", "900");
     }
 
+    TrackLanguages languages;
+
+    void ApplyLanguages()
+    {
+        languages.Apply(player);
+        if (current != null && !string.IsNullOrEmpty(tracks)) languages.Select(player, tracks);
+    }
+
     void TrackMenu(string type, Control anchor)
     {
-        if (current == null) return;
+        if (player == null) return;
         string prop = type == "audio" ? "aid" : "sid";
         ContextMenuStrip menu = new ContextMenuStrip();
         menu.Font = new Font("Segoe UI", 10f);
         bool any = false;
-        if (!string.IsNullOrEmpty(tracks))
+        if (current != null && !string.IsNullOrEmpty(tracks))
         {
             foreach (object o in new JavaScriptSerializer().Deserialize<ArrayList>(tracks))
             {
@@ -625,9 +636,11 @@ class MainForm : Form
                     d.Filter = L.T("subs") + "|*.srt;*.ass;*.ssa;*.sub;*.sup;*.vtt|" + L.T("allfiles") + "|*.*";
                     if (d.ShowDialog(this) == DialogResult.OK) player.Command("sub-add", d.FileName, "select");
                 }
-            });
+            }).Enabled = current != null;
         }
         else if (menu.Items.Count == 0) menu.Items.Add(L.T("noaudio")).Enabled = false;
+        if (type == "audio") menu.Items.Add(new ToolStripSeparator());
+        menu.Items.Add(languages.Menu(type == "sub", ApplyLanguages));
         menu.Show(anchor, new Point(0, 0), ToolStripDropDownDirection.AboveRight);
         menuOpen = menu;
     }

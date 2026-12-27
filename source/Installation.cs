@@ -55,7 +55,7 @@ static class Installation
 
         Set(UninstallKey, "DisplayName", AppName);
         Set(UninstallKey, "DisplayIcon", icon);
-        Set(UninstallKey, "DisplayVersion", "1.4");
+        Set(UninstallKey, "DisplayVersion", "1.5");
         Set(UninstallKey, "Publisher", AppName);
         Set(UninstallKey, "InstallLocation", Folder);
         Set(UninstallKey, "UninstallString", "\"" + Exe + "\" /desinstaller");
