@@ -369,6 +369,16 @@ class MainForm : Form
         };
         add("keys", "F1", delegate { ShowInfo(InfoForm.Shortcuts(scale)); });
         add("tech", "I", ToggleStats).Enabled = current != null;
+        ToolStripMenuItem decoding = new ToolStripMenuItem(L.T("abdecode"));
+        foreach (bool g in new[] { true, false })
+        {
+            bool gpu = g;
+            ToolStripMenuItem item = new ToolStripMenuItem(L.T(gpu ? "gfx" : "cpu"));
+            item.Checked = GpuDecoding == gpu;
+            item.Click += delegate { SetDecoding(gpu); };
+            decoding.DropDownItems.Add(item);
+        }
+        menu.Items.Add(decoding);
         menu.Items.Add(new ToolStripSeparator());
         add("checkupd", null, delegate
         {
@@ -726,6 +736,14 @@ class MainForm : Form
         else if (playing) player.Command("set", "pause", "no");
     }
 
+    // Change le decodage tout de suite, meme pendant un film, et garde le choix.
+    void SetDecoding(bool gpu)
+    {
+        GpuDecoding = gpu;
+        player.Command("set", "hwdec", gpu ? "auto-safe" : "no");
+        if (imageForm != null) imageForm.ShowDecoding(gpu);
+    }
+
     ImageSettings image;
     ImageForm imageForm;
 
@@ -733,11 +751,7 @@ class MainForm : Form
     {
         if (image == null) return;
         if (imageForm != null) { imageForm.Close(); return; }
-        imageForm = new ImageForm(image, scale, delegate { image.Apply(player); }, GpuDecoding, delegate(bool on)
-        {
-            GpuDecoding = on;
-            player.Command("set", "hwdec", on ? "auto-safe" : "no");
-        });
+        imageForm = new ImageForm(image, scale, delegate { image.Apply(player); }, GpuDecoding, SetDecoding);
         imageForm.FormClosed += delegate { imageForm = null; };
         Rectangle r = RectangleToScreen(ClientRectangle);
         imageForm.Location = new Point(r.Right - imageForm.Width - S(16), Math.Max(r.Top + S(8), r.Bottom - S(92) - imageForm.Height));

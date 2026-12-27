@@ -151,6 +151,7 @@ class ImageForm : Form
     readonly Slider[] sliders = new Slider[ImageSettings.Count];
     readonly Label[] numbers = new Label[ImageSettings.Count];
     readonly ImageSettings settings;
+    readonly CheckBox box = new CheckBox();
 
     public ImageForm(ImageSettings settings, float scale, Action changed, bool gpu, Action<bool> gpuChanged)
     {
@@ -203,7 +204,6 @@ class ImageForm : Form
             numbers[i] = k;
             Controls.AddRange(new Control[] { l, s, k });
         }
-        CheckBox box = new CheckBox();
         box.Text = L.T("gpu");
         box.Checked = gpu;
         box.SetBounds(S(16), S(66) + sliders.Length * S(34), S(424), S(28));
@@ -212,6 +212,8 @@ class ImageForm : Form
         ClientSize = new Size(S(450), S(62) + sliders.Length * S(34) + S(42));
         Display();
     }
+
+    public void ShowDecoding(bool gpu) { box.Checked = gpu; }
 
     public void Display()
     {
