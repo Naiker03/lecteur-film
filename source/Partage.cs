@@ -335,7 +335,7 @@ class ShareServer
 
     static string LoginPage(string lang, string message)
     {
-        return Page(lang, "<h1>Lecteur Film</h1><p>{{entercode}}</p><form method=post action='/'><input name=code inputmode=numeric autocomplete=off maxlength=6 autofocus><button>{{openbtn}}</button></form><p class=e>" + (message == "" ? "" : "{{" + message + "}}") + "</p>");
+        return Page(lang, "<h1>Lector Film</h1><p>{{entercode}}</p><form method=post action='/'><input name=code inputmode=numeric autocomplete=off maxlength=6 autofocus><button>{{openbtn}}</button></form><p class=e>" + (message == "" ? "" : "{{" + message + "}}") + "</p>");
     }
 
     static string Page(string lang, string body) { return Frame(lang, L.Fill(lang, body)); }
@@ -345,7 +345,7 @@ class ShareServer
         StringBuilder menu = new StringBuilder("<p><label>" + Html(L.T(lang, "lang")) + " <select onchange=\"document.cookie='langue='+this.value+';path=/;max-age=31536000';location=location.pathname\" style='padding:8px;font-size:15px;background:#2a2a30;color:#fff;border:1px solid #555;border-radius:8px;width:auto;margin-top:16px'>");
         foreach (string c in L.Codes) menu.Append("<option value=" + c + (c == lang ? " selected" : "") + ">" + Html(L.Names[c]) + "</option>");
         body += menu + "</select></label></p>";
-        return "<!DOCTYPE html><html lang=" + lang + (lang == "ar" ? " dir=rtl" : "") + "><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Lecteur Film</title><style>" +
+        return "<!DOCTYPE html><html lang=" + lang + (lang == "ar" ? " dir=rtl" : "") + "><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Lector Film</title><style>" +
             "body{background:#1c1c20;color:#eee;font:16px system-ui,sans-serif;max-width:720px;margin:0 auto;padding:16px}h1{font-size:22px}" +
             "input{width:100%;box-sizing:border-box;padding:12px;font-size:18px;border-radius:8px;border:1px solid #555;background:#2a2a30;color:#fff;margin-bottom:12px}" +
             "button,a{display:inline-block;padding:11px 14px;border-radius:8px;border:0;background:#3a3a42;color:#fff;text-decoration:none;font-size:15px;margin:0 8px 8px 0}" +

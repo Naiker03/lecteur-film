@@ -1,4 +1,4 @@
-# Lecteur Film
+# Lector Film
 
 Un lecteur vidéo léger pour Windows 10 et 11 (64 bits), basé sur [mpv](https://mpv.io) : 4K HDR, partage Wi-Fi vers le téléphone par QR code, télécommande, réglages d'image et 16 langues.
 

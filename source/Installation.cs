@@ -10,8 +10,8 @@ using Microsoft.Win32;
 static class Installation
 {
     public static readonly string[] Extensions = { ".mkv", ".mp4", ".avi", ".mov", ".m4v", ".ts", ".m2ts", ".webm", ".wmv", ".mpg", ".mpeg", ".flv" };
-    public const string Version = "1.7.1";
-    const string ProgId = "LecteurFilm.Video", AppName = "Lecteur Film", ExeName = "LecteurFilm.exe", DllName = "libmpv-2.dll", LicenceName = "LICENCE.txt";
+    public const string Version = "1.7.2";
+    const string ProgId = "LecteurFilm.Video", AppName = "Lector Film", OldName = "Lecteur Film", ExeName = "LecteurFilm.exe", DllName = "libmpv-2.dll", LicenceName = "LICENCE.txt";
     const string UninstallKey = @"Software\Microsoft\Windows\CurrentVersion\Uninstall\LecteurFilm";
     const string AppPathKey = @"Software\Microsoft\Windows\CurrentVersion\App Paths\" + ExeName;
 
@@ -19,6 +19,9 @@ static class Installation
     public static readonly string Exe = Path.Combine(Folder, ExeName);
     static readonly string StartLink = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Programs), AppName + ".lnk");
     static readonly string DesktopLink = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory), AppName + ".lnk");
+
+    // Raccourcis crees avant la 1.7.2, quand l'application s'appelait encore "Lecteur Film".
+    static string OldLink(string link) { return Path.Combine(Path.GetDirectoryName(link), OldName + ".lnk"); }
 
     [DllImport("shell32.dll")] static extern void SHChangeNotify(int evt, uint flags, IntPtr a, IntPtr b);
 
@@ -35,7 +38,7 @@ static class Installation
         string command = "\"" + Exe + "\" \"%1\"", icon = "\"" + Exe + "\",0";
         const string classes = @"Software\Classes\", caps = @"Software\LecteurFilm\Capabilities";
 
-        Set(classes + ProgId, "", "Vidéo (Lecteur Film)");
+        Set(classes + ProgId, "", "Vidéo (Lector Film)");
         Set(classes + ProgId + @"\DefaultIcon", "", icon);
         Set(classes + ProgId + @"\shell\open\command", "", command);
         Set(classes + @"Applications\" + ExeName, "FriendlyAppName", AppName);
@@ -64,9 +67,17 @@ static class Installation
         Set(UninstallKey, "NoModify", 1);
         Set(UninstallKey, "NoRepair", 1);
 
-        Shortcut(StartLink);
-        if (desktop) Shortcut(DesktopLink);
+        PlaceLink(StartLink, true);
+        PlaceLink(DesktopLink, desktop);
         SHChangeNotify(0x08000000, 0, IntPtr.Zero, IntPtr.Zero);
+    }
+
+    static void PlaceLink(string link, bool wanted)
+    {
+        string old = OldLink(link);
+        bool renamed = File.Exists(old);
+        if (wanted || renamed) Shortcut(link);
+        if (renamed) File.Delete(old);
     }
 
     static void Shortcut(string link)
@@ -90,8 +101,7 @@ static class Installation
         foreach (string ext in Extensions)
             using (RegistryKey k = u.OpenSubKey(classes + ext + @"\OpenWithProgids", true)) if (k != null) k.DeleteValue(ProgId, false);
         using (RegistryKey k = u.OpenSubKey(@"Software\RegisteredApplications", true)) if (k != null) k.DeleteValue("LecteurFilm", false);
-        File.Delete(StartLink);
-        File.Delete(DesktopLink);
+        foreach (string link in new[] { StartLink, DesktopLink }) { File.Delete(link); File.Delete(OldLink(link)); }
         SHChangeNotify(0x08000000, 0, IntPtr.Zero, IntPtr.Zero);
     }
 

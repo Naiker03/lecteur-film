@@ -93,7 +93,7 @@ class InfoForm : Form
         Add(r, L.T("abdecode"), L.T(gpu ? "gfx" : "cpu"));
         Add(r, L.T("absystem"), SystemName());
         Add(r, L.T("ablicence"), "GPL 3");
-        return new InfoForm(L.T("about"), "Lecteur Film", r, 150, true, scale);
+        return new InfoForm(L.T("about"), "Lector Film", r, 150, true, scale);
     }
 
     public static InfoForm Shortcuts(float scale)

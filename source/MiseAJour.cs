@@ -124,7 +124,7 @@ class UpdateForm : Form
         this.film = film;
         Func<int, int> S = delegate(int v) { return (int)Math.Round(v * scale); };
         AutoScaleMode = AutoScaleMode.None;
-        Text = "Lecteur Film";
+        Text = "Lector Film";
         FormBorderStyle = FormBorderStyle.FixedDialog;
         MaximizeBox = MinimizeBox = ShowInTaskbar = false;
         StartPosition = FormStartPosition.CenterParent;

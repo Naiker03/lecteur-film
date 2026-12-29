@@ -268,7 +268,7 @@ class MainForm : Form
 
         using (Graphics g = CreateGraphics()) scale = g.DpiX / 96f;
         AutoScaleMode = AutoScaleMode.None;
-        Text = "Lecteur Film";
+        Text = "Lector Film";
         Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
         BackColor = Color.Black;
         ClientSize = new Size(S(1100), S(690));
@@ -386,7 +386,7 @@ class MainForm : Form
             {
                 if (closing) return;
                 if (fullscreen) ToggleFullscreen();
-                MessageBox.Show(this, ok ? string.Format(L.T("uptodate"), Installation.Version) : L.T("updcheckfail"), "Lecteur Film", MessageBoxButtons.OK, ok ? MessageBoxIcon.Information : MessageBoxIcon.Warning);
+                MessageBox.Show(this, ok ? string.Format(L.T("uptodate"), Installation.Version) : L.T("updcheckfail"), "Lector Film", MessageBoxButtons.OK, ok ? MessageBoxIcon.Information : MessageBoxIcon.Warning);
             });
         });
         add("website", null, delegate { OpenLink("https://naiker03.github.io/lecteur-film/?lang=" + L.Current); });
@@ -540,15 +540,15 @@ class MainForm : Form
             {
                 string f = current;
                 current = null;
-                Text = "Lecteur Film";
+                Text = "Lector Film";
                 video.Invalidate();
-                MessageBox.Show(this, L.T("cantread") + "\n" + f + "\n\n" + msg, "Lecteur Film", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show(this, L.T("cantread") + "\n" + f + "\n\n" + msg, "Lector Film", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             };
             player.Closed += delegate { closed = true; Close(); };
         }
         catch (Exception ex)
         {
-            MessageBox.Show(this, ex.Message, "Lecteur Film", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            MessageBox.Show(this, ex.Message, "Lector Film", MessageBoxButtons.OK, MessageBoxIcon.Error);
             closed = true;
             Close();
             return;
@@ -588,7 +588,7 @@ class MainForm : Form
             case "pause": paused = v != null && (bool)v; UpdatePlaying(); break;
             case "eof-reached": eof = v != null && (bool)v; break;
             case "track-list": tracks = (string)v; break;
-            case "media-title": if (current != null && v != null) Text = Path.GetFileNameWithoutExtension(current) + " - Lecteur Film"; break;
+            case "media-title": if (current != null && v != null) Text = Path.GetFileNameWithoutExtension(current) + " - Lector Film"; break;
         }
     }
 

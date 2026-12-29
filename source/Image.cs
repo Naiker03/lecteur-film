@@ -101,7 +101,7 @@ class ImageSettings
 //!HEIGHT 1
 //!COMPONENTS 4
 //!COMPUTE 1 1
-//!DESC Lecteur Film : mesure de la scene
+//!DESC Lector Film : mesure de la scene
 void hook() {
     float s = 0.0, s2 = 0.0;
     for (int y = 0; y < 18; y++)
@@ -128,7 +128,7 @@ void hook() {
 //!HOOK OUTPUT
 //!BIND HOOKED
 //!BIND MESURE
-//!DESC Lecteur Film : chaleur et contraste dynamique
+//!DESC Lector Film : chaleur et contraste dynamique
 vec4 hook() {
     vec4 c = HOOKED_tex(HOOKED_pos);
     vec3 v = c.rgb * vec3(1.0 + 0.12 * chaleur, 1.0, 1.0 - 0.18 * chaleur);

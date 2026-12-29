@@ -189,8 +189,8 @@ Aucun
 min
 s
 Go
-Installer Lecteur Film
-Lecteur Film sera installé pour votre compte Windows, sans droits administrateur.
+Installer Lector Film
+Lector Film sera installé pour votre compte Windows, sans droits administrateur.
 Créer un raccourci sur le bureau
 Installer
 Installation en cours...
@@ -199,11 +199,11 @@ Fermez d'abord le lecteur, puis réessayez.
 Réessayer
 Installation terminée.\n\nPour ouvrir vos films directement avec ce lecteur, cliquez ci-dessous puis définissez-le par défaut.
 Choisir par défaut...
-Désinstaller Lecteur Film ?\n\nVos films ne seront pas modifiés.
-Lecteur Film est désinstallé.
+Désinstaller Lector Film ?\n\nVos films ne seront pas modifiés.
+Lector Film est désinstallé.
 Décodage par la carte graphique
 Langue préférée
-Une nouvelle version de Lecteur Film est disponible.\n\nVersion installée : {1}\nNouvelle version : {0}
+Une nouvelle version de Lector Film est disponible.\n\nVersion installée : {1}\nNouvelle version : {0}
 Cette mise à jour est nécessaire pour continuer à utiliser l'application.
 Mettre à jour
 Plus tard
@@ -218,7 +218,7 @@ Vous utilisez la dernière version ({0}).
 Impossible de vérifier les mises à jour. Vérifiez votre connexion Internet.
 Site web
 Signaler un problème
-À propos de Lecteur Film
+À propos de Lector Film
 Moteur vidéo
 Décodage vidéo
 Système
@@ -305,8 +305,8 @@ None
 min
 s
 GB
-Install Lecteur Film
-Lecteur Film will be installed for your Windows account, without administrator rights.
+Install Lector Film
+Lector Film will be installed for your Windows account, without administrator rights.
 Create a desktop shortcut
 Install
 Installing...
@@ -315,11 +315,11 @@ Failed:
 Try again
 Installation complete.\n\nTo open your movies directly with this player, click below, then set it as default.
 Set as default...
-Uninstall Lecteur Film?\n\nYour movies will not be affected.
-Lecteur Film has been uninstalled.
+Uninstall Lector Film?\n\nYour movies will not be affected.
+Lector Film has been uninstalled.
 Decode with the graphics card
 Preferred language
-A new version of Lecteur Film is available.\n\nInstalled version: {1}\nNew version: {0}
+A new version of Lector Film is available.\n\nInstalled version: {1}\nNew version: {0}
 This update is required to continue using the application.
 Update
 Later
@@ -334,7 +334,7 @@ You are using the latest version ({0}).
 Could not check for updates. Check your Internet connection.
 Website
 Report a problem
-About Lecteur Film
+About Lector Film
 Video engine
 Video decoding
 System
@@ -421,8 +421,8 @@ Ninguno
 min
 s
 GB
-Instalar Lecteur Film
-Lecteur Film se instalará para su cuenta de Windows, sin permisos de administrador.
+Instalar Lector Film
+Lector Film se instalará para su cuenta de Windows, sin permisos de administrador.
 Crear un acceso directo en el escritorio
 Instalar
 Instalando...
@@ -431,11 +431,11 @@ Error:
 Reintentar
 Instalación completada.\n\nPara abrir sus películas directamente con este reproductor, haga clic abajo y establézcalo como predeterminado.
 Predeterminado...
-¿Desinstalar Lecteur Film?\n\nSus películas no se modificarán.
-Lecteur Film se ha desinstalado.
+¿Desinstalar Lector Film?\n\nSus películas no se modificarán.
+Lector Film se ha desinstalado.
 Decodificar con la tarjeta gráfica
 Idioma preferido
-Hay una nueva versión de Lecteur Film disponible.\n\nVersión instalada: {1}\nNueva versión: {0}
+Hay una nueva versión de Lector Film disponible.\n\nVersión instalada: {1}\nNueva versión: {0}
 Esta actualización es necesaria para seguir utilizando la aplicación.
 Actualizar
 Más tarde
@@ -450,7 +450,7 @@ Está utilizando la última versión ({0}).
 No se han podido buscar actualizaciones. Compruebe su conexión a Internet.
 Sitio web
 Informar de un problema
-Acerca de Lecteur Film
+Acerca de Lector Film
 Motor de vídeo
 Decodificación
 Sistema
@@ -537,8 +537,8 @@ Nenhum
 min
 s
 GB
-Instalar o Lecteur Film
-O Lecteur Film será instalado na sua conta do Windows, sem direitos de administrador.
+Instalar o Lector Film
+O Lector Film será instalado na sua conta do Windows, sem direitos de administrador.
 Criar um atalho no ambiente de trabalho
 Instalar
 A instalar...
@@ -547,11 +547,11 @@ Falhou:
 Tentar novamente
 Instalação concluída.\n\nPara abrir os filmes diretamente com este leitor, clique abaixo e defina-o como predefinido.
 Predefinir...
-Desinstalar o Lecteur Film?\n\nOs seus filmes não serão alterados.
-O Lecteur Film foi desinstalado.
+Desinstalar o Lector Film?\n\nOs seus filmes não serão alterados.
+O Lector Film foi desinstalado.
 Descodificar com a placa gráfica
 Idioma preferido
-Está disponível uma nova versão do Lecteur Film.\n\nVersão instalada: {1}\nNova versão: {0}
+Está disponível uma nova versão do Lector Film.\n\nVersão instalada: {1}\nNova versão: {0}
 Esta atualização é necessária para continuar a utilizar a aplicação.
 Atualizar
 Mais tarde
@@ -566,7 +566,7 @@ Está a utilizar a versão mais recente ({0}).
 Não foi possível procurar atualizações. Verifique a ligação à Internet.
 Site
 Comunicar um problema
-Acerca do Lecteur Film
+Acerca do Lector Film
 Motor de vídeo
 Descodificação
 Sistema
@@ -653,8 +653,8 @@ Nessuno
 min
 s
 GB
-Installa Lecteur Film
-Lecteur Film verrà installato per l'account Windows corrente, senza diritti di amministratore.
+Installa Lector Film
+Lector Film verrà installato per l'account Windows corrente, senza diritti di amministratore.
 Crea un collegamento sul desktop
 Installa
 Installazione in corso...
@@ -663,11 +663,11 @@ Errore:
 Riprova
 Installazione completata.\n\nPer aprire i film direttamente con questo lettore, fare clic qui sotto e impostarlo come predefinito.
 Imposta predefinito...
-Disinstallare Lecteur Film?\n\nI film non verranno modificati.
-Lecteur Film è stato disinstallato.
+Disinstallare Lector Film?\n\nI film non verranno modificati.
+Lector Film è stato disinstallato.
 Decodifica con la scheda grafica
 Lingua preferita
-È disponibile una nuova versione di Lecteur Film.\n\nVersione installata: {1}\nNuova versione: {0}
+È disponibile una nuova versione di Lector Film.\n\nVersione installata: {1}\nNuova versione: {0}
 Questo aggiornamento è necessario per continuare a utilizzare l'applicazione.
 Aggiorna
 Più tardi
@@ -682,7 +682,7 @@ Cerca aggiornamenti
 Impossibile cercare aggiornamenti. Verificare la connessione a Internet.
 Sito web
 Segnala un problema
-Informazioni su Lecteur Film
+Informazioni su Lector Film
 Motore video
 Decodifica video
 Sistema
@@ -769,8 +769,8 @@ Keine
 Min.
 s
 GB
-Lecteur Film installieren
-Lecteur Film wird für Ihr Windows-Konto installiert, ohne Administratorrechte.
+Lector Film installieren
+Lector Film wird für Ihr Windows-Konto installiert, ohne Administratorrechte.
 Desktop-Verknüpfung erstellen
 Installieren
 Wird installiert...
@@ -779,11 +779,11 @@ Fehlgeschlagen:
 Erneut versuchen
 Installation abgeschlossen.\n\nUm Filme direkt mit diesem Player zu öffnen, klicken Sie unten und legen Sie ihn als Standard fest.
 Als Standard festlegen...
-Lecteur Film deinstallieren?\n\nIhre Filme bleiben unverändert.
-Lecteur Film wurde deinstalliert.
+Lector Film deinstallieren?\n\nIhre Filme bleiben unverändert.
+Lector Film wurde deinstalliert.
 Dekodierung mit der Grafikkarte
 Bevorzugte Sprache
-Eine neue Version von Lecteur Film ist verfügbar.\n\nInstallierte Version: {1}\nNeue Version: {0}
+Eine neue Version von Lector Film ist verfügbar.\n\nInstallierte Version: {1}\nNeue Version: {0}
 Dieses Update ist erforderlich, um die Anwendung weiter zu nutzen.
 Aktualisieren
 Später
@@ -798,7 +798,7 @@ Sie verwenden die neueste Version ({0}).
 Die Suche nach Updates ist fehlgeschlagen. Prüfen Sie Ihre Internetverbindung.
 Website
 Problem melden
-Über Lecteur Film
+Über Lector Film
 Video-Engine
 Videodekodierung
 System
@@ -885,8 +885,8 @@ Geen
 min
 s
 GB
-Lecteur Film installeren
-Lecteur Film wordt geïnstalleerd voor uw Windows-account, zonder beheerdersrechten.
+Lector Film installeren
+Lector Film wordt geïnstalleerd voor uw Windows-account, zonder beheerdersrechten.
 Snelkoppeling op het bureaublad maken
 Installeren
 Bezig met installeren...
@@ -895,11 +895,11 @@ Mislukt:
 Opnieuw proberen
 Installatie voltooid.\n\nKlik hieronder en stel deze speler in als standaard om uw films er direct mee te openen.
 Als standaard instellen...
-Lecteur Film verwijderen?\n\nUw films blijven ongewijzigd.
-Lecteur Film is verwijderd.
+Lector Film verwijderen?\n\nUw films blijven ongewijzigd.
+Lector Film is verwijderd.
 Decoderen met de grafische kaart
 Voorkeurstaal
-Er is een nieuwe versie van Lecteur Film beschikbaar.\n\nGeïnstalleerde versie: {1}\nNieuwe versie: {0}
+Er is een nieuwe versie van Lector Film beschikbaar.\n\nGeïnstalleerde versie: {1}\nNieuwe versie: {0}
 Deze update is vereist om de toepassing te blijven gebruiken.
 Bijwerken
 Later
@@ -914,7 +914,7 @@ U gebruikt de nieuwste versie ({0}).
 Er kon niet naar updates worden gezocht. Controleer uw internetverbinding.
 Website
 Een probleem melden
-Over Lecteur Film
+Over Lector Film
 Video-engine
 Videodecodering
 Systeem
@@ -1001,8 +1001,8 @@ Brak
 min
 s
 GB
-Zainstaluj Lecteur Film
-Lecteur Film zostanie zainstalowany dla bieżącego konta Windows, bez uprawnień administratora.
+Zainstaluj Lector Film
+Lector Film zostanie zainstalowany dla bieżącego konta Windows, bez uprawnień administratora.
 Utwórz skrót na pulpicie
 Zainstaluj
 Instalowanie...
@@ -1011,11 +1011,11 @@ Niepowodzenie:
 Spróbuj ponownie
 Instalacja zakończona.\n\nAby otwierać filmy bezpośrednio w tym odtwarzaczu, należy kliknąć poniżej i ustawić go jako domyślny.
 Ustaw jako domyślny...
-Odinstalować Lecteur Film?\n\nFilmy pozostaną nienaruszone.
-Lecteur Film został odinstalowany.
+Odinstalować Lector Film?\n\nFilmy pozostaną nienaruszone.
+Lector Film został odinstalowany.
 Dekodowanie kartą graficzną
 Preferowany język
-Dostępna jest nowa wersja programu Lecteur Film.\n\nZainstalowana wersja: {1}\nNowa wersja: {0}
+Dostępna jest nowa wersja programu Lector Film.\n\nZainstalowana wersja: {1}\nNowa wersja: {0}
 Ta aktualizacja jest wymagana do dalszego korzystania z aplikacji.
 Aktualizuj
 Później
@@ -1030,7 +1030,7 @@ Używana jest najnowsza wersja ({0}).
 Nie udało się sprawdzić aktualizacji. Należy sprawdzić połączenie z Internetem.
 Strona internetowa
 Zgłoś problem
-Lecteur Film – informacje
+Lector Film – informacje
 Silnik wideo
 Dekodowanie wideo
 System
@@ -1117,8 +1117,8 @@ Yok
 dk
 sn
 GB
-Lecteur Film'i yükle
-Lecteur Film, yönetici izni olmadan Windows hesabınız için yüklenecek.
+Lector Film'i yükle
+Lector Film, yönetici izni olmadan Windows hesabınız için yüklenecek.
 Masaüstü kısayolu oluştur
 Yükle
 Yükleniyor...
@@ -1127,11 +1127,11 @@ Başarısız:
 Tekrar dene
 Yükleme tamamlandı.\n\nFilmlerinizi doğrudan bu oynatıcıyla açmak için aşağıya tıklayın ve varsayılan yapın.
 Varsayılan yap...
-Lecteur Film kaldırılsın mı?\n\nFilmleriniz değiştirilmeyecek.
-Lecteur Film kaldırıldı.
+Lector Film kaldırılsın mı?\n\nFilmleriniz değiştirilmeyecek.
+Lector Film kaldırıldı.
 Ekran kartıyla kod çözme
 Tercih edilen dil
-Lecteur Film için yeni bir sürüm mevcut.\n\nYüklü sürüm: {1}\nYeni sürüm: {0}
+Lector Film için yeni bir sürüm mevcut.\n\nYüklü sürüm: {1}\nYeni sürüm: {0}
 Uygulamayı kullanmaya devam etmek için bu güncelleme gereklidir.
 Güncelle
 Daha sonra
@@ -1146,7 +1146,7 @@ En son sürümü kullanıyorsunuz ({0}).
 Güncellemeler denetlenemedi. İnternet bağlantınızı kontrol edin.
 Web sitesi
 Sorun bildir
-Lecteur Film hakkında
+Lector Film hakkında
 Video motoru
 Video kod çözme
 Sistem
@@ -1233,8 +1233,8 @@ Teknik bilgiler
 мин
 с
 ГБ
-Установка Lecteur Film
-Lecteur Film будет установлен для вашей учётной записи Windows без прав администратора.
+Установка Lector Film
+Lector Film будет установлен для вашей учётной записи Windows без прав администратора.
 Создать ярлык на рабочем столе
 Установить
 Установка...
@@ -1243,11 +1243,11 @@ Lecteur Film будет установлен для вашей учётной з
 Повторить
 Установка завершена.\n\nЧтобы открывать фильмы сразу в этом плеере, нажмите ниже и назначьте его по умолчанию.
 По умолчанию...
-Удалить Lecteur Film?\n\nВаши фильмы не будут затронуты.
-Lecteur Film удалён.
+Удалить Lector Film?\n\nВаши фильмы не будут затронуты.
+Lector Film удалён.
 Декодирование видеокартой
 Предпочитаемый язык
-Доступна новая версия Lecteur Film.\n\nУстановленная версия: {1}\nНовая версия: {0}
+Доступна новая версия Lector Film.\n\nУстановленная версия: {1}\nНовая версия: {0}
 Это обновление необходимо для дальнейшего использования приложения.
 Обновить
 Позже
@@ -1262,7 +1262,7 @@ Lecteur Film удалён.
 Не удалось проверить обновления. Проверьте подключение к Интернету.
 Веб-сайт
 Сообщить о проблеме
-О программе Lecteur Film
+О программе Lector Film
 Видеодвижок
 Декодирование
 Система
@@ -1349,8 +1349,8 @@ Esc
 хв
 с
 ГБ
-Встановлення Lecteur Film
-Lecteur Film буде встановлено для вашого облікового запису Windows без прав адміністратора.
+Встановлення Lector Film
+Lector Film буде встановлено для вашого облікового запису Windows без прав адміністратора.
 Створити ярлик на робочому столі
 Встановити
 Встановлення...
@@ -1359,11 +1359,11 @@ Lecteur Film буде встановлено для вашого обліков�
 Спробувати ще раз
 Встановлення завершено.\n\nЩоб відкривати фільми одразу в цьому програвачі, натисніть нижче й зробіть його типовим.
 Зробити типовим...
-Видалити Lecteur Film?\n\nВаші фільми залишаться недоторканими.
-Lecteur Film видалено.
+Видалити Lector Film?\n\nВаші фільми залишаться недоторканими.
+Lector Film видалено.
 Декодування відеокартою
 Бажана мова
-Доступна нова версія Lecteur Film.\n\nВстановлена версія: {1}\nНова версія: {0}
+Доступна нова версія Lector Film.\n\nВстановлена версія: {1}\nНова версія: {0}
 Це оновлення необхідне для подальшого використання застосунку.
 Оновити
 Пізніше
@@ -1378,7 +1378,7 @@ Lecteur Film видалено.
 Не вдалося перевірити оновлення. Перевірте підключення до Інтернету.
 Вебсайт
 Повідомити про проблему
-Про Lecteur Film
+Про Lector Film
 Відеорушій
 Декодування
 Система
@@ -1465,8 +1465,8 @@ Esc
 د
 ث
 غ.ب
-تثبيت Lecteur Film
-سيتم تثبيت Lecteur Film لحسابك في Windows دون صلاحيات المسؤول.
+تثبيت Lector Film
+سيتم تثبيت Lector Film لحسابك في Windows دون صلاحيات المسؤول.
 إنشاء اختصار على سطح المكتب
 تثبيت
 جارٍ التثبيت...
@@ -1475,11 +1475,11 @@ Esc
 إعادة المحاولة
 اكتمل التثبيت.\n\nلفتح أفلامك مباشرة بهذا المشغّل، انقر أدناه ثم عيّنه كتطبيق افتراضي.
 تعيين كافتراضي...
-هل تريد إزالة Lecteur Film؟\n\nلن يتم المساس بأفلامك.
-تمت إزالة Lecteur Film.
+هل تريد إزالة Lector Film؟\n\nلن يتم المساس بأفلامك.
+تمت إزالة Lector Film.
 فك الترميز ببطاقة الرسومات
 اللغة المفضلة
-يتوفر إصدار جديد من Lecteur Film.\n\nالإصدار المثبّت: {1}\nالإصدار الجديد: {0}
+يتوفر إصدار جديد من Lector Film.\n\nالإصدار المثبّت: {1}\nالإصدار الجديد: {0}
 هذا التحديث ضروري لمواصلة استخدام التطبيق.
 تحديث
 لاحقًا
@@ -1494,7 +1494,7 @@ Esc
 تعذّر البحث عن تحديثات. تحقق من اتصالك بالإنترنت.
 الموقع الإلكتروني
 الإبلاغ عن مشكلة
-حول Lecteur Film
+حول Lector Film
 محرك الفيديو
 فك ترميز الفيديو
 النظام
@@ -1581,8 +1581,8 @@ VLC में चलाएँ
 मि.
 से.
 GB
-Lecteur Film इंस्टॉल करें
-Lecteur Film आपके Windows खाते के लिए, एडमिन अधिकारों के बिना इंस्टॉल होगा।
+Lector Film इंस्टॉल करें
+Lector Film आपके Windows खाते के लिए, एडमिन अधिकारों के बिना इंस्टॉल होगा।
 डेस्कटॉप शॉर्टकट बनाएँ
 इंस्टॉल करें
 इंस्टॉल हो रहा है...
@@ -1591,11 +1591,11 @@ Lecteur Film आपके Windows खाते के लिए, एडमिन
 दोबारा कोशिश करें
 इंस्टॉलेशन पूरा हुआ।\n\nअपनी फ़िल्में सीधे इस प्लेयर में खोलने के लिए नीचे क्लिक करें और इसे डिफ़ॉल्ट बनाएँ।
 डिफ़ॉल्ट बनाएँ...
-Lecteur Film अनइंस्टॉल करें?\n\nआपकी फ़िल्मों में कोई बदलाव नहीं होगा।
-Lecteur Film अनइंस्टॉल हो गया।
+Lector Film अनइंस्टॉल करें?\n\nआपकी फ़िल्मों में कोई बदलाव नहीं होगा।
+Lector Film अनइंस्टॉल हो गया।
 ग्राफ़िक्स कार्ड से डिकोड करें
 पसंदीदा भाषा
-Lecteur Film का नया संस्करण उपलब्ध है।\n\nइंस्टॉल किया गया संस्करण: {1}\nनया संस्करण: {0}
+Lector Film का नया संस्करण उपलब्ध है।\n\nइंस्टॉल किया गया संस्करण: {1}\nनया संस्करण: {0}
 ऐप का उपयोग जारी रखने के लिए यह अपडेट आवश्यक है।
 अपडेट करें
 बाद में
@@ -1610,7 +1610,7 @@ Lecteur Film का नया संस्करण उपलब्ध है।
 अपडेट की जाँच नहीं हो सकी। अपना इंटरनेट कनेक्शन जाँचें।
 वेबसाइट
 समस्या की सूचना दें
-Lecteur Film के बारे में
+Lector Film के बारे में
 वीडियो इंजन
 वीडियो डिकोडिंग
 सिस्टम
@@ -1697,8 +1697,8 @@ Wi-Fi 共享
 分钟
 秒
 GB
-安装 Lecteur Film
-Lecteur Film 将安装到您的 Windows 帐户，无需管理员权限。
+安装 Lector Film
+Lector Film 将安装到您的 Windows 帐户，无需管理员权限。
 创建桌面快捷方式
 安装
 正在安装...
@@ -1707,11 +1707,11 @@ Lecteur Film 将安装到您的 Windows 帐户，无需管理员权限。
 重试
 安装完成。\n\n要直接用此播放器打开电影，请点击下方按钮并将其设为默认。
 设为默认...
-要卸载 Lecteur Film 吗？\n\n您的电影不会受到影响。
-Lecteur Film 已卸载。
+要卸载 Lector Film 吗？\n\n您的电影不会受到影响。
+Lector Film 已卸载。
 使用显卡解码
 首选语言
-Lecteur Film 有新版本可用。\n\n已安装版本：{1}\n新版本：{0}
+Lector Film 有新版本可用。\n\n已安装版本：{1}\n新版本：{0}
 需要安装此更新才能继续使用本应用。
 更新
 稍后
@@ -1726,7 +1726,7 @@ Lecteur Film 有新版本可用。\n\n已安装版本：{1}\n新版本：{0}
 无法检查更新。请检查您的网络连接。
 网站
 报告问题
-关于 Lecteur Film
+关于 Lector Film
 视频引擎
 视频解码
 系统
@@ -1813,8 +1813,8 @@ PC に接続できません（共有が停止中？）
 分
 秒
 GB
-Lecteur Film のインストール
-Lecteur Film を、管理者権限なしでお使いの Windows アカウントにインストールします。
+Lector Film のインストール
+Lector Film を、管理者権限なしでお使いの Windows アカウントにインストールします。
 デスクトップにショートカットを作成
 インストール
 インストール中...
@@ -1823,11 +1823,11 @@ Lecteur Film を、管理者権限なしでお使いの Windows アカウント�
 再試行
 インストールが完了しました。\n\n映画を直接このプレーヤーで開くには、下をクリックして既定に設定してください。
 既定に設定...
-Lecteur Film をアンインストールしますか？\n\n映画ファイルには影響しません。
-Lecteur Film をアンインストールしました。
+Lector Film をアンインストールしますか？\n\n映画ファイルには影響しません。
+Lector Film をアンインストールしました。
 グラフィックカードでデコード
 優先する言語
-Lecteur Film の新しいバージョンが利用可能です。\n\nインストール済みのバージョン：{1}\n新しいバージョン：{0}
+Lector Film の新しいバージョンが利用可能です。\n\nインストール済みのバージョン：{1}\n新しいバージョン：{0}
 アプリを引き続き使用するには、この更新が必要です。
 更新
 後で
@@ -1842,7 +1842,7 @@ Lecteur Film の新しいバージョンが利用可能です。\n\nインスト
 更新を確認できませんでした。インターネット接続を確認してください。
 ウェブサイト
 問題を報告
-Lecteur Film について
+Lector Film について
 動画エンジン
 動画デコード
 システム
@@ -1929,8 +1929,8 @@ PC에 연결할 수 없습니다 (공유가 중지되었나요?)
 분
 초
 GB
-Lecteur Film 설치
-Lecteur Film이 관리자 권한 없이 사용자의 Windows 계정에 설치됩니다.
+Lector Film 설치
+Lector Film이 관리자 권한 없이 사용자의 Windows 계정에 설치됩니다.
 바탕 화면 바로 가기 만들기
 설치
 설치 중...
@@ -1939,11 +1939,11 @@ Lecteur Film이 관리자 권한 없이 사용자의 Windows 계정에 설치됩
 다시 시도
 설치가 완료되었습니다.\n\n영화를 이 플레이어로 바로 열려면 아래를 클릭하고 기본 앱으로 설정하세요.
 기본값으로 설정...
-Lecteur Film을 제거하시겠습니까?\n\n영화 파일은 그대로 유지됩니다.
-Lecteur Film이 제거되었습니다.
+Lector Film을 제거하시겠습니까?\n\n영화 파일은 그대로 유지됩니다.
+Lector Film이 제거되었습니다.
 그래픽 카드로 디코딩
 선호 언어
-Lecteur Film의 새 버전을 사용할 수 있습니다.\n\n설치된 버전: {1}\n새 버전: {0}
+Lector Film의 새 버전을 사용할 수 있습니다.\n\n설치된 버전: {1}\n새 버전: {0}
 애플리케이션을 계속 사용하려면 이 업데이트가 필요합니다.
 업데이트
 나중에
@@ -1958,7 +1958,7 @@ Lecteur Film의 새 버전을 사용할 수 있습니다.\n\n설치된 버전: {
 업데이트를 확인할 수 없습니다. 인터넷 연결을 확인하세요.
 웹사이트
 문제 신고
-Lecteur Film 정보
+Lector Film 정보
 비디오 엔진
 비디오 디코딩
 시스템
